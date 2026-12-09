@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2563EB&center=true&vCenter=true&width=780&lines=Databricks+Partner+Multi-Agent+Research+System;5-Agent+LangGraph+Orchestration+%26+Verification;Multi-Model+Routing+(Groq+%2B+Gemini+%2B+NVIDIA+NIM)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2563EB&center=true&vCenter=true&width=800&lines=Databricks+Partner+Multi-Agent+Research+System;5-Agent+LangGraph+Orchestration+%26+Verification;Multi-Model+Routing+(Groq+%2B+Gemini+%2B+NVIDIA+NIM)" alt="Typing SVG" />
 
 <p>
-  <img src="https://shields.ioPython-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://shields.ioLangGraph-Multi_Agent-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
-  <img src="https://shields.ioDatabricks-Partner_Directory-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
-  <img src="https://shields.ioGoogle_Gemini-2.5_Flash-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://shields.ioNVIDIA_NIM-Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA NIM" />
-  <img src="https://shields.ioSQLite-Checkpoints-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/LangGraph-Multi_Agent-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Databricks-Partner_Directory-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Google_Gemini-2.5_Flash-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/NVIDIA_NIM-Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA NIM" />
+  <img src="https://img.shields.io/badge/SQLite-Checkpoints-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
 
 <p><strong>An autonomous two-level LangGraph multi-agent research pipeline that discovers, verifies, and enriches all 1,966 Databricks Partner Directory companies with source-quoted executive leadership (CEO, CTO), official websites, and verified business emails.</strong></p>
