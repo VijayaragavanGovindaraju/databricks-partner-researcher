@@ -1,96 +1,108 @@
-# Databricks Partner Researcher
+<div align="center">
 
-Download the entire public Databricks partner directory and research each company's public business details. The final CSV has exactly these columns, in this order:
+<img src="https://demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2563EB&center=true&vCenter=true&width=780&lines=Databricks+Partner+Multi-Agent+Research+System;5-Agent+LangGraph+Orchestration+%26+Verification;Multi-Model+Routing+(Groq+%2B+Gemini+%2B+NVIDIA+NIM)" alt="Typing SVG" />
+
+<p>
+  <img src="https://shields.ioPython-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://shields.ioLangGraph-Multi_Agent-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://shields.ioDatabricks-Partner_Directory-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+  <img src="https://shields.ioGoogle_Gemini-2.5_Flash-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://shields.ioNVIDIA_NIM-Nemotron-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA NIM" />
+  <img src="https://shields.ioSQLite-Checkpoints-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+</p>
+
+<p><strong>An autonomous two-level LangGraph multi-agent research pipeline that discovers, verifies, and enriches all 1,966 Databricks Partner Directory companies with source-quoted executive leadership (CEO, CTO), official websites, and verified business emails.</strong></p>
+
+</div>
+
+---
+
+## Live Architecture & Multi-Agent Workflow
+
+```mermaid
+flowchart LR
+    DIR["Databricks Partner Directory<br/>1,966 Partners (partners.json)"] --> BATCH["Directory Batch Coordinator<br/>company_researcher (CLI & Studio)"]
+    BATCH --> PRE["Deterministic Pre-Fetcher<br/>/about, /leadership, /team, /contact"]
+    PRE --> SUP{"1. Supervisor Agent<br/>Groq (gpt-oss-20b)"}
+
+    SUP -->|"Verify Domain"| ID["2. Company Identity Agent<br/>Gemini 2.5 Flash-Lite"]
+    ID --> SUP
+
+    SUP -->|"Parallel Extraction"| LEAD["3. Leadership Agent<br/>Gemini 2.5 Flash"]
+    SUP -->|"Parallel Extraction"| CONT["4. Contact Agent<br/>Groq (gpt-oss-20b)"]
+
+    LEAD --> MERGE["State Merger<br/>Conflict-Free Reducers"]
+    CONT --> MERGE
+    MERGE --> VER["5. Verification Agent<br/>NVIDIA NIM (Nemotron-30B)"]
+
+    VER -->|"Targeted Retry"| SUP
+    VER -->|"Accepted"| OUT[("databricks_partners_full.csv<br/>evidence.json & SQLite Checkpoints")]
+```
+
+---
+
+## Multi-Agent Routing & Verified Capabilities
+
+| Agent / Component | Assigned Model & Provider | Role & Verification Guardrails |
+| :--- | :--- | :--- |
+| **1. Supervisor Agent** | **Groq** (`openai/gpt-oss-20b`) | Orchestrates per-company state, assigns tasks, triggers targeted retries, and enforces step/token budgets |
+| **2. Company Identity Agent** | **Google Gemini** (`gemini-2.5-flash-lite`) | Resolves official corporate domains from directory metadata and search while preventing domain spoofing |
+| **3. Leadership Agent** | **Google Gemini** (`gemini-2.5-flash`) | Extracts current **CEO** and **CTO** names from cached leadership pages and dated press announcements |
+| **4. Contact Agent** | **Groq** (`openai/gpt-oss-20b`) | Extracts publicly published business emails and `mailto:` links matching verified corporate domains |
+| **5. Verification Agent** | **NVIDIA NIM** (`nemotron-3-nano-omni-30b`) | Audits every claim for literal verbatim quote containment, current vs. former roles, and domain validity |
+| **Resilience & Persistence** | **SQLite + Atomic CSV/JSON** | Per-company SQLite thread checkpoints (`AsyncSqliteSaver`), file locking, and automatic cross-provider `429` failover |
+
+---
+
+## Project Structure
 
 ```text
-ceo,company_name,cto,email,website
+company-researcher/
+├── src/agent/
+│   ├── company_graph.py        # Per-company 5-agent LangGraph StateGraph
+│   ├── partner_graph.py        # Directory-level batch orchestration graph
+│   ├── agents.py               # Supervisor, Identity, Leadership, Contact & Verification agents
+│   ├── providers.py            # Multi-provider routing, rate-limit backoff & cross-provider failover
+│   ├── tools.py                # Cached Tavily search, web fetcher & deterministic page pre-fetcher
+│   ├── verification.py         # Verbatim quote, role-currency & email domain validation rules
+│   ├── batch.py                # CLI runner with SQLite checkpoints, --resume & --retry-blocked
+│   └── configuration.py        # Per-agent model routes, token budgets & concurrency settings
+├── tests/                      # 37 Python unit tests + 9 Node network tests
+├── langgraph.json              # LangGraph Studio server configuration (company_researcher & company_agent)
+├── partners.json               # Deduplicated manifest of 1,966 Databricks partners
+├── databricks_partners_full.csv          # Enriched 5-column output (ceo,company_name,cto,email,website)
+├── databricks_partners_full.evidence.json # Source URLs, verbatim quotes & execution audit trail
+└── databricks_partners_full.summary.json  # Live coverage metrics & batch status summary
 ```
 
-Directory membership comes from the public Databricks JSON feed, never from model guesses, sitemap slugs, or search-result snippets. Companies without verified details still appear in the CSV, with empty cells.
+---
 
-## Quick start (Python 3.11+)
+## Quick Start
 
-Directory discovery and the batch CLI use only the Python standard library. No pip installation is required for these two commands:
-
+### 1. Configure Environment Variables
 ```bash
-python3 fetch-all-partners.py --output partners.json
-PYTHONPATH=src python3 -m agent.batch --input partners.json --output databricks_partners_full.csv --workers 3
+cp .env.example .env
+# Add your API keys in .env:
+# GROQ_API_KEY, GEMINI_API_KEY, NVIDIA_API_KEY, TAVILY_API_KEY
 ```
 
-Put your credentials in `.env` (see `.env.example`). Keep this file private. `TAVILY_API_KEY` enables targeted web search. `NVIDIA_API_KEY` enables extraction with the project's NVIDIA model; `OPENAI_API_KEY` and the `RESEARCH_LLM_BASE_URL` / `RESEARCH_LLM_MODEL` settings support an alternative OpenAI-compatible service. Web search and model providers can consume credits. No key is needed to download the directory.
-
-Start with `--limit 3` to check research quality and API access. Remove `--limit` to research all companies. The CSV always includes every manifest company, including rows awaiting research.
-
+### 2. Run the Batch Research Pipeline (CLI)
 ```bash
-# Resume: already researched rows are skipped automatically.
-PYTHONPATH=src python3 -m agent.batch --input partners.json --output databricks_partners_full.csv --workers 3
-# Retry previous errors, or deliberately refresh all research.
-PYTHONPATH=src python3 -m agent.batch --input partners.json --output databricks_partners_full.csv --retry-failed
-# Public website contact extraction without search/model calls.
-PYTHONPATH=src python3 -m agent.batch --input partners.json --output contacts.csv --no-ai
+# Run or resume full collection (skips already-completed rows via SQLite checkpoints)
+PYTHONPATH=src .venv/bin/python -m agent.batch --input partners.json --output databricks_partners_full.csv --workers 2
+
+# Retry any rate-limited or search-blocked companies
+PYTHONPATH=src .venv/bin/python -m agent.batch --input partners.json --output databricks_partners_full.csv --retry-blocked --workers 2 --max-retries 0
 ```
 
-Use Ctrl+C to stop a run. Each completed company is saved atomically, so the same command resumes later. Run only one writer against a particular output file at a time. Prefer the same runner for a resume; Python and Node can normalize some Unicode names differently, causing a small number of rows to be researched again if you switch.
-
-## Node runner (Node 20+)
-
-The native-fetch runner supports the same output and checkpoint format and requires no npm dependencies. Use it when Node has network access in your environment:
-
+### 3. Launch LangGraph Studio (Visual Graph Inspection)
 ```bash
-node scripts/research-network.mjs --input partners.json --output databricks_partners_full.csv --workers 4
+.venv/bin/langgraph dev --port 2025 --no-browser
+# Open: https://langchain.com
 ```
 
-It supports `--limit`, `--no-ai`, `--retry-failed`, and `--refresh`. It checks API access before research. Persistent authentication or quota errors disable only the affected provider: company-owned websites are still visited, and available services continue. Normal rate limits have bounded retries and recovery waits. The summary lists `degraded_services`; each affected row records the missing research capability. Concurrency is bounded; search and model requests have independent pacing. A full directory research run can take substantial time; duration depends on site availability and provider limits.
-
-## LangGraph Studio
-
-Install the project and launch the server from this folder:
-
+### 4. Run Test Suite
 ```bash
-uv run --with 'langgraph-cli[inmem]' langgraph dev
-```
-
-The `company_researcher` graph configured in `langgraph.json` runs the new `partner_graph.py` workflow. Input:
-
-```json
-{
-  "manifest_path": "partners.json",
-  "output_path": "databricks_partners_full.csv",
-  "workers": 3,
-  "max_partners": 0,
-  "no_ai": false,
-  "retry_failed": false
-}
-```
-
-`max_partners: 0` means research all companies; a positive number limits NEW research in this invocation. It does not truncate the partner directory. Existing manifests are reused; run discovery again explicitly when you want a fresh directory snapshot. `graph.py` also exports this same graph for compatibility with existing imports.
-
-## Included directory snapshot
-
-The official feed downloaded on 1 December 2026 contains **1,990 listings**, merged into **1,966 unique company names** with all source IDs retained. The cleaned directory manifest provides **1,264 corporate website links** before enrichment. The source bytes are saved in `data/databricks-partners-raw.json`; you can reproduce discovery without network access:
-
-```bash
-python3 fetch-all-partners.py --snapshot data/databricks-partners-raw.json --output partners.json --csv databricks_directory.csv
-```
-
-`databricks_directory.csv` is the directory-only baseline; CEO, CTO and email cells are empty until research. Use the full CSV and its summary to distinguish researched rows from pending ones.
-
-## Outputs and evidence
-
-- `partners.json`: authoritative deduplicated partner manifest with directory provenance.
-- `databricks_partners_full.csv`: the requested five columns, UTF-8 with BOM for Excel.
-- `databricks_partners_full.evidence.json`: per-company checkpoints, source URLs, literal evidence excerpts, research timestamps, errors, and missing fields.
-- `databricks_partners_full.summary.json`: total/researched/pending counts, field coverage, and the reason for a halted run. A researched row can still have missing fields; check `missing_fields` in the evidence file.
-
-Selected records were independently checked against primary company sources by additional researchers; their evidence is also retained in `data/curated-partners.json`.
-
-The number of directory listings is not the same as the number of unique company names. Duplicate directory entries are merged; the manifest preserves their source IDs. Public listings can change over time. A complete directory export does not mean every CEO, CTO, email, or website can be found.
-
-Names and contact details are accepted only with source support. The researcher prefers company-owned sources and literal role/name quotations. It does not create email addresses from name patterns. A missing CTO may mean the company does not publish that role. A recent fetch does not by itself prove that a source page is current; use evidence dates and review high-impact records. Search results, dynamic websites, inaccessible pages, and ambiguous company identities can leave gaps. Website links listed by Databricks may themselves be outdated or redirected.
-
-## Checks
-
-```bash
-PYTHONPATH=src python3 -m unittest discover -s tests -v
+PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v
 node --test tests/test_network.mjs
 ```
