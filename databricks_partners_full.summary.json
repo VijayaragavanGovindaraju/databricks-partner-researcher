@@ -1,0 +1,21 @@
+{
+  "partners": 1966,
+  "researched": 1966,
+  "pending": 0,
+  "attempted": 1966,
+  "degraded_services": {
+    "llm": "API integrate.api.nvidia.com HTTP 429; disabled for this run"
+  },
+  "with_errors": 1304,
+  "complete_fields": 58,
+  "field_coverage": {
+    "ceo": 239,
+    "company_name": 1966,
+    "cto": 125,
+    "email": 425,
+    "website": 1318
+  },
+  "elapsed_seconds": 547,
+  "checked_at": "2026-12-01T06:54:45.011Z",
+  "halted_reason": null
+}

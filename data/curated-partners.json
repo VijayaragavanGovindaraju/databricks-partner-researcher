@@ -1,0 +1,3025 @@
+[
+  {
+    "company_name": "Capgemini",
+    "record": {
+      "ceo": "Aiman Ezzat",
+      "company_name": "Capgemini",
+      "cto": "",
+      "email": "",
+      "website": "https://www.capgemini.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Aiman Ezzat",
+        "quote": "Aiman Ezzat Chief Executive Officer",
+        "url": "https://www.capgemini.com/about-us/management-and-governance/management-team/"
+      },
+      "website": {
+        "value": "https://www.capgemini.com/",
+        "quote": "Databricks and Capgemini partner to help businesses unlock significant value through data and AI.",
+        "url": "https://www.capgemini.com/about-us/technology-partners/databricks/"
+      }
+    },
+    "seed_website": "",
+    "source_urls": [
+      "https://www.capgemini.com/about-us/management-and-governance/management-team/",
+      "https://www.capgemini.com/about-us/technology-partners/databricks/"
+    ],
+    "checked_at": "2026-12-01T06:27:41.357310+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto",
+      "email"
+    ],
+    "research_notes": [
+      "Published Chief Technology & Portfolio Officer, Global Business Lines title is scoped and was not treated as company-wide CTO."
+    ],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Cognizant",
+    "record": {
+      "ceo": "Ravi Kumar S",
+      "company_name": "Cognizant",
+      "cto": "",
+      "email": "inquiry@cognizant.com",
+      "website": "https://news.cognizant.com/2020-05-25-Cognizant-Receives-Databricks-2021-Consultant-and-Systems-Integrator-Customer-Impact-Award"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Ravi Kumar S",
+        "quote": "Ravi Kumar S was appointed CEO of Cognizant in January 2023.",
+        "url": "https://www.cognizant.com/us/en/about-cognizant/corporate-governance/leadership-team/ravi-kumar-s"
+      },
+      "email": {
+        "value": "inquiry@cognizant.com",
+        "quote": "Email: inquiry@cognizant.com",
+        "url": "https://www.cognizant.com/us/en/about-cognizant/contact-us"
+      }
+    },
+    "seed_website": "https://news.cognizant.com/2020-05-25-Cognizant-Receives-Databricks-2021-Consultant-and-Systems-Integrator-Customer-Impact-Award",
+    "source_urls": [
+      "https://www.cognizant.com/us/en/about-cognizant/corporate-governance/leadership-team/ravi-kumar-s",
+      "https://www.cognizant.com/us/en/about-cognizant/contact-us"
+    ],
+    "checked_at": "2026-12-01T06:27:41.357545+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "research_notes": [
+      "Babak Hodjat title is CTO, Artificial Intelligence; scoped title not recorded as company-wide CTO."
+    ],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Celebal Technologies",
+    "record": {
+      "ceo": "Anirudh Kala",
+      "company_name": "Celebal Technologies",
+      "cto": "",
+      "email": "enterprisesales@celebaltech.com",
+      "website": "https://www.celebaltech.com/databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Anirudh Kala",
+        "quote": "Anirudh Kala CEO, Co-Founder",
+        "url": "https://celebaltech.com/about-us/get-to-know-us"
+      },
+      "email": {
+        "value": "enterprisesales@celebaltech.com",
+        "quote": "Email: enterprisesales@celebaltech.com",
+        "url": "https://celebaltech.com/terms-and-conditions"
+      }
+    },
+    "seed_website": "https://www.celebaltech.com/databricks",
+    "source_urls": [
+      "https://celebaltech.com/about-us/get-to-know-us",
+      "https://celebaltech.com/terms-and-conditions"
+    ],
+    "checked_at": "2026-12-01T06:27:41.357579+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "research_notes": [],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "DATAPAO",
+    "record": {
+      "ceo": "Máté Gulyás",
+      "company_name": "DATAPAO",
+      "cto": "",
+      "email": "hello@datapao.com",
+      "website": "https://datapao.com/databricks-admin-center/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Máté Gulyás",
+        "quote": "Máté Gulyás, CEO of Datapao, commented:",
+        "url": "https://datapao.com/blog/datapao-ft1000-2026"
+      },
+      "email": {
+        "value": "hello@datapao.com",
+        "quote": "hello@datapao.com",
+        "url": "https://datapao.com/about-us"
+      }
+    },
+    "seed_website": "https://datapao.com/databricks-admin-center/",
+    "source_urls": [
+      "https://datapao.com/blog/datapao-ft1000-2026",
+      "https://datapao.com/about-us"
+    ],
+    "checked_at": "2026-12-01T06:27:41.357603+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "research_notes": [
+      "CTO not confirmed from current official pages; third-party-only claim omitted."
+    ],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "DataArt",
+    "record": {
+      "ceo": "Eugene Goland",
+      "company_name": "DataArt",
+      "cto": "Yuri Gubin",
+      "email": "sales@dataart.com",
+      "website": "https://www.dataart.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Eugene Goland",
+        "quote": "Eugene Goland Co-Founder & CEO / New York, USA",
+        "url": "https://www.dataart.com/company/team"
+      },
+      "cto": {
+        "value": "Yuri Gubin",
+        "quote": "Yuri Gubin is Chief Technology Officer at DataArt.",
+        "url": "https://www.dataart.com/company/team/yuri-gubin"
+      },
+      "email": {
+        "value": "sales@dataart.com",
+        "quote": "sales@dataart.com",
+        "url": "https://www.dataart.com/contact-us"
+      },
+      "website": {
+        "value": "https://www.dataart.com/",
+        "quote": "DataArt is a Databricks consulting partner helping organizations turn data into clear insight and practical AI applications.",
+        "url": "https://www.dataart.com/data-analytics-ai-solutions-with-databricks"
+      }
+    },
+    "seed_website": "",
+    "source_urls": [
+      "https://www.dataart.com/company/team",
+      "https://www.dataart.com/company/team/yuri-gubin",
+      "https://www.dataart.com/contact-us",
+      "https://www.dataart.com/data-analytics-ai-solutions-with-databricks"
+    ],
+    "checked_at": "2026-12-01T06:27:41.357609+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "research_notes": [],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "EPAM",
+    "record": {
+      "ceo": "Balazs Fejes",
+      "company_name": "EPAM",
+      "cto": "",
+      "email": "sales@epam.com",
+      "website": "https://www.epam.com/about/who-we-are/partners/databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Balazs Fejes",
+        "quote": "Balazs Fejes is the CEO and president of EPAM Systems, Inc.",
+        "url": "https://www.epam.com/about/who-we-are/leadership/executive-management/balazs-fejes"
+      },
+      "email": {
+        "value": "sales@epam.com",
+        "quote": "sales@epam.com",
+        "url": "https://www.epam.com/content/dam/epam/free_library/Brochures/DIAL_Education_Brochure.pdf"
+      }
+    },
+    "seed_website": "https://www.epam.com/about/who-we-are/partners/databricks",
+    "source_urls": [
+      "https://www.epam.com/about/who-we-are/leadership/executive-management/balazs-fejes",
+      "https://www.epam.com/content/dam/epam/free_library/Brochures/DIAL_Education_Brochure.pdf"
+    ],
+    "checked_at": "2026-12-01T06:28:43.891270+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [
+      "cto"
+    ],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "EY",
+    "record": {
+      "ceo": "Janet Truncale",
+      "company_name": "EY",
+      "cto": "",
+      "email": "",
+      "website": "https://www.ey.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Janet Truncale",
+        "quote": "Janet Truncale is the EY Global Chair and CEO",
+        "url": "https://www.ey.com/en_us/people/janet-truncale"
+      },
+      "website": {
+        "value": "https://www.ey.com/",
+        "quote": "Website: ey.com",
+        "url": "https://www.databricks.com/partners/partner-directory/ey"
+      }
+    },
+    "seed_website": "",
+    "source_urls": [
+      "https://www.ey.com/en_us/people/janet-truncale",
+      "https://www.databricks.com/partners/partner-directory/ey"
+    ],
+    "checked_at": "2026-12-01T06:27:41.357632+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto",
+      "email"
+    ],
+    "research_notes": [
+      "Nicola Morini Bianzino current primary bio says Global Chief Client Technology Officer, so CTO field left blank."
+    ],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Domo",
+    "record": {
+      "ceo": "",
+      "company_name": "Domo",
+      "cto": "",
+      "email": "",
+      "website": "https://www.domo.com/partners/databricks"
+    },
+    "evidence": {},
+    "seed_website": "https://www.domo.com/partners/databricks",
+    "source_urls": [
+      "https://www.domo.com/company",
+      "https://www.progress.com/company",
+      "https://domo-webflow.domo.com/author/daren-thayne"
+    ],
+    "checked_at": "2026-12-01T06:27:41.357647+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "ceo",
+      "cto",
+      "email"
+    ],
+    "research_notes": [
+      "Official /company redirects to Progress. Acquisition completed; historic independent Domo CEO and CTO titles omitted pending current independent role verification."
+    ],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Fivetran",
+    "record": {
+      "ceo": "George Fraser",
+      "company_name": "Fivetran",
+      "cto": "",
+      "email": "sales@fivetran.com",
+      "website": "https://www.fivetran.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "George Fraser",
+        "quote": "George Fraser will continue serving as CEO",
+        "url": "https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents"
+      },
+      "email": {
+        "value": "sales@fivetran.com",
+        "quote": "sales@fivetran.com",
+        "url": "https://www.fivetran.com/faq"
+      },
+      "website": {
+        "value": "https://www.fivetran.com/",
+        "quote": "Fivetran, Databricks’ Data Ingestion Partner of the Year",
+        "url": "https://www.fivetran.com/partners/technology/databricks"
+      }
+    },
+    "seed_website": "",
+    "source_urls": [
+      "https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents",
+      "https://www.fivetran.com/faq",
+      "https://www.fivetran.com/partners/technology/databricks"
+    ],
+    "checked_at": "2026-12-01T06:28:43.891165+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [
+      "cto"
+    ],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Deloitte",
+    "record": {
+      "ceo": "Joe Ucuzoglu",
+      "company_name": "Deloitte",
+      "cto": "John Gray",
+      "email": "",
+      "website": "https://www.deloitte.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Joe Ucuzoglu",
+        "quote": "Joe Ucuzoglu is the Deloitte Global CEO",
+        "url": "https://www.deloitte.com/global/en/about/people/profiles.jucuzoglu%2B9eebcccb.html"
+      },
+      "cto": {
+        "value": "John Gray",
+        "quote": "John Gray serves as Deloitte Global Chief Technology Officer.",
+        "url": "https://www.deloitte.com/ie/en/about/people/profiles.jgray%2B6f69adda.html"
+      },
+      "website": {
+        "value": "https://www.deloitte.com/",
+        "quote": "As a Global Elite partner to Databricks, Deloitte",
+        "url": "https://www.deloitte.com/us/en/alliances/databricks-alliance.html"
+      }
+    },
+    "seed_website": "",
+    "source_urls": [
+      "https://www.deloitte.com/global/en/about/people/profiles.jucuzoglu%2B9eebcccb.html",
+      "https://www.deloitte.com/ie/en/about/people/profiles.jgray%2B6f69adda.html",
+      "https://www.deloitte.com/us/en/alliances/databricks-alliance.html"
+    ],
+    "checked_at": "2026-12-01T06:28:43.891192+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [
+      "email"
+    ],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Thoughtworks US",
+    "record": {
+      "ceo": "Mike Sutcliff",
+      "company_name": "Thoughtworks US",
+      "cto": "Rachel Laycock",
+      "email": "contact-us@thoughtworks.com",
+      "website": "https://www.thoughtworks.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Mike Sutcliff",
+        "quote": "Mike Sutcliff Chief Executive Officer and Director",
+        "url": "https://www.thoughtworks.com/about-us/leaders"
+      },
+      "cto": {
+        "value": "Rachel Laycock",
+        "quote": "Rachel Laycock Chief Technology Officer",
+        "url": "https://www.thoughtworks.com/about-us/leaders"
+      },
+      "email": {
+        "value": "contact-us@thoughtworks.com",
+        "quote": "Email contact-us@thoughtworks.com",
+        "url": "https://www.thoughtworks.com/contact-us/office-locations"
+      },
+      "website": {
+        "value": "https://www.thoughtworks.com/",
+        "quote": "As a Databricks Silver Tier Partner, we help organizations unlock the full potential of their data",
+        "url": "https://www.thoughtworks.com/en-us/about-us/partnerships/technology/databricks"
+      }
+    },
+    "seed_website": "",
+    "source_urls": [
+      "https://www.thoughtworks.com/about-us/leaders",
+      "https://www.thoughtworks.com/contact-us/office-locations",
+      "https://www.thoughtworks.com/en-us/about-us/partnerships/technology/databricks"
+    ],
+    "checked_at": "2026-12-01T06:28:43.891199+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Slalom",
+    "record": {
+      "ceo": "Brad Jackson",
+      "company_name": "Slalom",
+      "cto": "",
+      "email": "connect@slalom.com",
+      "website": "https://www.slalom.com/us/en/who-we-are/partners/databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Brad Jackson",
+        "quote": "Brad Jackson\nCEO & Cofounder, Slalom",
+        "url": "https://www.slalom.com/us/en/who-we-are/leadership"
+      },
+      "email": {
+        "value": "connect@slalom.com",
+        "quote": "connect@slalom.com",
+        "url": "https://go.slalom.com/AzureCloudMigration"
+      }
+    },
+    "seed_website": "https://www.slalom.com/us/en/who-we-are/partners/databricks",
+    "source_urls": [
+      "https://www.slalom.com/us/en/who-we-are/leadership",
+      "https://go.slalom.com/AzureCloudMigration"
+    ],
+    "checked_at": "2026-12-01T06:28:43.891235+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [
+      "cto"
+    ],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Tredence",
+    "record": {
+      "ceo": "Shub Bhowmick",
+      "company_name": "Tredence",
+      "cto": "Sumit Mehra",
+      "email": "info@tredence.com",
+      "website": "https://www.tredence.com/industries/databricks-coe"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Shub Bhowmick",
+        "quote": "Shub Bhowmick\n\nChief Executive Officer & Co-founder",
+        "url": "https://www.tredence.com/company/our-culture"
+      },
+      "cto": {
+        "value": "Sumit Mehra",
+        "quote": "Sumit Mehra\n\nChief Technology Officer & Co-founder",
+        "url": "https://www.tredence.com/company/our-culture"
+      },
+      "email": {
+        "value": "info@tredence.com",
+        "quote": "info@tredence.com",
+        "url": "https://www.tredence.com/contact-us/"
+      }
+    },
+    "seed_website": "https://www.tredence.com/industries/databricks-coe",
+    "source_urls": [
+      "https://www.tredence.com/company/our-culture",
+      "https://www.tredence.com/contact-us/"
+    ],
+    "checked_at": "2026-12-01T06:28:43.891251+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Wipro",
+    "record": {
+      "ceo": "Srini Pallia",
+      "company_name": "Wipro",
+      "cto": "",
+      "email": "info@wipro.com",
+      "website": "https://www.wipro.com/partner-ecosystem/databricks/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Srini Pallia",
+        "quote": "Srini Pallia is the Chief Executive Officer and Managing Director of Wipro Limited.",
+        "url": "https://www.wipro.com/leadership/srini-pallia/"
+      },
+      "email": {
+        "value": "info@wipro.com",
+        "quote": "To know more about Wipro’s collections offerings, please reach out to info@wipro.com",
+        "url": "https://www.wipro.com/business-process/collections-as-a-service/"
+      }
+    },
+    "seed_website": "https://www.wipro.com/partner-ecosystem/databricks/",
+    "source_urls": [
+      "https://www.wipro.com/leadership/srini-pallia/",
+      "https://www.wipro.com/business-process/collections-as-a-service/"
+    ],
+    "checked_at": "2026-12-01T06:28:43.891261+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [
+      "cto"
+    ],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Xebia",
+    "record": {
+      "ceo": "Anand Sahay",
+      "company_name": "Xebia",
+      "cto": "Niels Zeilemaker",
+      "email": "info@xebia.com",
+      "website": "http://xebia.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Anand Sahay",
+        "quote": "Anand Sahay\n\nCEO & Executive Director",
+        "url": "https://xebia.com/team/"
+      },
+      "cto": {
+        "value": "Niels Zeilemaker",
+        "quote": "Niels Zeilemaker\n\nGlobal CTO at Xebia with broad experience across startups and global enterprises.",
+        "url": "https://xebia.com/artificial-intelligence/"
+      },
+      "email": {
+        "value": "info@xebia.com",
+        "quote": "If you have any questions, you can reach out to info@xebia.com",
+        "url": "https://xebia.com/blog/virtual-instructor-led-training-how-does-it-work/"
+      }
+    },
+    "seed_website": "http://xebia.com/",
+    "source_urls": [
+      "https://xebia.com/team/",
+      "https://xebia.com/artificial-intelligence/",
+      "https://xebia.com/blog/virtual-instructor-led-training-how-does-it-work/"
+    ],
+    "checked_at": "2026-12-01T06:28:43.891279+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Freshworks",
+    "record": {
+      "ceo": "Dennis Woodside",
+      "company_name": "Freshworks",
+      "cto": "Murali Swaminathan",
+      "email": "sales@freshworks.com",
+      "website": "https://www.freshworks.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Dennis Woodside",
+        "quote": "Dennis Woodside\n\nCEO and President",
+        "url": "https://www.freshworks.com/company/leadership/"
+      },
+      "cto": {
+        "value": "Murali Swaminathan",
+        "quote": "Murali Swaminathan\n\nChief Technology Officer",
+        "url": "https://www.freshworks.com/company/leadership/"
+      },
+      "email": {
+        "value": "sales@freshworks.com",
+        "quote": "sales@freshworks.com",
+        "url": "https://www.freshworks.com/company/leadership/"
+      }
+    },
+    "seed_website": "https://www.freshworks.com/",
+    "source_urls": [
+      "https://www.freshworks.com/company/leadership/"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685023+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Grafana Labs",
+    "record": {
+      "ceo": "Raj Dutt",
+      "company_name": "Grafana Labs",
+      "cto": "Tom Wilkie",
+      "email": "info@grafana.com",
+      "website": "https://grafana.com/solutions/databricks/visualize/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Raj Dutt",
+        "quote": "Join Grafana Labs CEO/Co-founder Raj Dutt",
+        "url": "https://grafana.com/events/observabilitycon/2026/agenda/opening-keynote/"
+      },
+      "cto": {
+        "value": "Tom Wilkie",
+        "quote": "Tom Wilkie\n\nChief Technology Officer, Grafana Labs",
+        "url": "https://grafana.com/events/observabilitycon/2026/agenda/opening-keynote/"
+      },
+      "email": {
+        "value": "info@grafana.com",
+        "quote": "Prefer email? Send a message to info@grafana.com.",
+        "url": "https://grafana.com/contact/"
+      }
+    },
+    "seed_website": "https://grafana.com/solutions/databricks/visualize/",
+    "source_urls": [
+      "https://grafana.com/events/observabilitycon/2026/agenda/opening-keynote/",
+      "https://grafana.com/contact/"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685057+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Fortanix",
+    "record": {
+      "ceo": "Anand Kashyap",
+      "company_name": "Fortanix",
+      "cto": "Jethro Beekman",
+      "email": "info@fortanix.com",
+      "website": "https://www.fortanix.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Anand Kashyap",
+        "quote": "Anand Kashyap\n\nCEO and Co-founder",
+        "url": "https://www.fortanix.com/company/about"
+      },
+      "cto": {
+        "value": "Jethro Beekman",
+        "quote": "Dr Jethro Beekman\n\nChief Technology Officer & Chief Information Security Officer",
+        "url": "https://www.fortanix.com/company/about"
+      },
+      "email": {
+        "value": "info@fortanix.com",
+        "quote": "info@fortanix.com",
+        "url": "https://www.fortanix.com/contact-us"
+      }
+    },
+    "seed_website": "https://www.fortanix.com/",
+    "source_urls": [
+      "https://www.fortanix.com/company/about",
+      "https://www.fortanix.com/contact-us"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685069+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Fiddler AI",
+    "record": {
+      "ceo": "Krishna Gade",
+      "company_name": "Fiddler AI",
+      "cto": "",
+      "email": "info@fiddler.ai",
+      "website": "https://www.fiddler.ai/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Krishna Gade",
+        "quote": "Krishna Gade Founder and CEO",
+        "url": "https://www.fiddler.ai/about"
+      },
+      "email": {
+        "value": "info@fiddler.ai",
+        "quote": "If you have an idea for the topic for our next video, let us know (info@fiddler.ai).",
+        "url": "https://www.fiddler.ai/blog/ai-explained-video-series",
+        "retrieval_note": "Literal email in official-site search index (page update July 1 2026); rendered extraction omits paragraph."
+      }
+    },
+    "seed_website": "https://www.fiddler.ai/",
+    "source_urls": [
+      "https://www.fiddler.ai/about",
+      "https://www.fiddler.ai/blog/ai-explained-video-series"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685079+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [
+      "cto"
+    ],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Endava",
+    "record": {
+      "ceo": "Rob Machin",
+      "company_name": "Endava",
+      "cto": "Matt Cloke",
+      "email": "",
+      "website": "https://www.endava.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Rob Machin",
+        "quote": "Rob Machin\n\nInterim Chief Executive Officer",
+        "url": "https://www.endava.com/who-we-are/leadership"
+      },
+      "cto": {
+        "value": "Matt Cloke",
+        "quote": "Matt Cloke\n\nChief Technology Officer",
+        "url": "https://www.endava.com/who-we-are/leadership"
+      },
+      "website": {
+        "value": "https://www.endava.com/",
+        "quote": "We work with Databricks to help organisations simplify data, unlock AI",
+        "url": "https://www.endava.com/who-we-are/partners"
+      }
+    },
+    "seed_website": "",
+    "source_urls": [
+      "https://www.endava.com/who-we-are/leadership",
+      "https://www.endava.com/who-we-are/partners"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685084+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [
+      "email"
+    ],
+    "notes": "CEO is interim as of November 2 2026; former CEO John Cotterell is Founder and Strategic Advisor.",
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Enigma",
+    "record": {
+      "ceo": "Hicham Oudghiri",
+      "company_name": "Enigma",
+      "cto": "",
+      "email": "contact@enigma.com",
+      "website": "https://www.enigma.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Hicham Oudghiri",
+        "quote": "Hicham Oudghiri is CEO and co-founder of Enigma.",
+        "url": "https://www.enigma.com/resources/blog/mcp-anchor-your-ai-with-ground-truth-business-data"
+      },
+      "email": {
+        "value": "contact@enigma.com",
+        "quote": "To request a call about Enigma API packages and integrations, email contact@enigma.com.",
+        "url": "https://www.enigma.com/company/support"
+      }
+    },
+    "seed_website": "https://www.enigma.com/",
+    "source_urls": [
+      "https://www.enigma.com/resources/blog/mcp-anchor-your-ai-with-ground-truth-business-data",
+      "https://www.enigma.com/company/support"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685092+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [
+      "cto"
+    ],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Estuary",
+    "record": {
+      "ceo": "David Yaffe",
+      "company_name": "Estuary",
+      "cto": "Johnny Graettinger",
+      "email": "info@estuary.dev",
+      "website": "https://estuary.dev/destination/databricks/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "David Yaffe",
+        "quote": "David Yaffe is a co-founder and the CEO of Estuary.",
+        "url": "https://estuary.dev/author/dave/"
+      },
+      "cto": {
+        "value": "Johnny Graettinger",
+        "quote": "Johnny Graettinger is the Co-Founder and CTO of Estuary",
+        "url": "https://estuary.dev/author/johnny/"
+      },
+      "email": {
+        "value": "info@estuary.dev",
+        "quote": "Contact us (info@estuary.dev).",
+        "url": "https://docs.estuary.dev/concepts/connectors/"
+      }
+    },
+    "seed_website": "https://estuary.dev/destination/databricks/",
+    "source_urls": [
+      "https://estuary.dev/author/dave/",
+      "https://estuary.dev/author/johnny/",
+      "https://docs.estuary.dev/concepts/connectors/"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685103+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Etleap",
+    "record": {
+      "ceo": "Christian Romming",
+      "company_name": "Etleap",
+      "cto": "",
+      "email": "info@etleap.com",
+      "website": "https://etleap.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Christian Romming",
+        "quote": "Christian Romming\n\nFounder & CEO",
+        "url": "https://etleap.com/blog/why-streaming-updates-break-iceberg-compaction"
+      },
+      "email": {
+        "value": "info@etleap.com",
+        "quote": "For more information, email info@etleap.com",
+        "url": "https://etleap.com/blog/etleap-achieves-amazon-redshift-ready-designation"
+      }
+    },
+    "seed_website": "https://etleap.com/",
+    "source_urls": [
+      "https://etleap.com/blog/why-streaming-updates-break-iceberg-compaction",
+      "https://etleap.com/blog/etleap-achieves-amazon-redshift-ready-designation"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685110+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [
+      "cto"
+    ],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Glean",
+    "record": {
+      "ceo": "Arvind Jain",
+      "company_name": "Glean",
+      "cto": "Vishwanath T R",
+      "email": "support@glean.com",
+      "website": "https://www.glean.com/partners/databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Arvind Jain",
+        "quote": "Arvind Jain is the Founder and CEO of Glean",
+        "url": "https://www.glean.com/about"
+      },
+      "cto": {
+        "value": "Vishwanath T R",
+        "quote": "Vishwanath T R Co-founder and CTO",
+        "url": "https://www.glean.com/about"
+      },
+      "email": {
+        "value": "support@glean.com",
+        "quote": "The official submittal method is email to support@glean.com",
+        "url": "https://www.glean.com/website-terms"
+      }
+    },
+    "seed_website": "https://www.glean.com/partners/databricks",
+    "source_urls": [
+      "https://www.glean.com/about",
+      "https://www.glean.com/website-terms"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685116+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [],
+    "notes": "Published generic email is customer support, not a dedicated sales inbox.",
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "GrowthBook",
+    "record": {
+      "ceo": "Graham McNicoll",
+      "company_name": "GrowthBook",
+      "cto": "Jeremy Dorn",
+      "email": "info@growthbook.io",
+      "website": "https://www.growthbook.io/growthbook-for-databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Graham McNicoll",
+        "quote": "Graham McNicoll\n\nCo-Founder & CEO",
+        "url": "https://www.growthbook.io/about"
+      },
+      "cto": {
+        "value": "Jeremy Dorn",
+        "quote": "Jeremy Dorn\n\nCo-Founder & CTO",
+        "url": "https://www.growthbook.io/about"
+      },
+      "email": {
+        "value": "info@growthbook.io",
+        "quote": "Drop us a line via email (info@growthbook.io)",
+        "url": "https://www.growthbook.io/blog/growth-book-0-2-3-shipped"
+      }
+    },
+    "seed_website": "https://www.growthbook.io/growthbook-for-databricks",
+    "source_urls": [
+      "https://www.growthbook.io/about",
+      "https://www.growthbook.io/blog/growth-book-0-2-3-shipped"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685121+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Fractal",
+    "record": {
+      "ceo": "Srikanth Velamakanni",
+      "company_name": "Fractal",
+      "cto": "Shashidhar Ramakrishnaiah",
+      "email": "info@fractal.ai",
+      "website": "https://fractal.ai/partners/databricks/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Srikanth Velamakanni",
+        "quote": "Srikanth Velamakanni, Group CEO and Executive Vice-Chairman",
+        "url": "https://fractal.ai/about-us/media/newly-listed-fractal-crosses-rs-100-cr-pat-in-q3/"
+      },
+      "cto": {
+        "value": "Shashidhar Ramakrishnaiah",
+        "quote": "Shashidhar Ramakrishnaiah\n\nChief Technology Officer",
+        "url": "https://fractal.ai/about-us/leadership-team/"
+      },
+      "email": {
+        "value": "info@fractal.ai",
+        "quote": "info@fractal.ai",
+        "url": "https://fractal.ai/docs/Whitepaper/Fractal-Transforming-Software-Engineering-Blueprint-For-Implementation.pdf"
+      }
+    },
+    "seed_website": "https://fractal.ai/partners/databricks/",
+    "source_urls": [
+      "https://fractal.ai/about-us/media/newly-listed-fractal-crosses-rs-100-cr-pat-in-q3/",
+      "https://fractal.ai/about-us/leadership-team/",
+      "https://fractal.ai/docs/Whitepaper/Fractal-Transforming-Software-Engineering-Blueprint-For-Implementation.pdf"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685127+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "Faros AI",
+    "record": {
+      "ceo": "Vitaly Gordon",
+      "company_name": "Faros AI",
+      "cto": "Matthew Tovbin",
+      "email": "",
+      "website": "https://www.faros.ai/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Vitaly Gordon",
+        "quote": "Vitaly Gordon\n\nFounder & CEO",
+        "url": "https://www.faros.ai/company"
+      },
+      "cto": {
+        "value": "Matthew Tovbin",
+        "quote": "Matthew Tovbin\n\nFounder & CTO",
+        "url": "https://www.faros.ai/company"
+      }
+    },
+    "seed_website": "https://www.faros.ai/",
+    "source_urls": [
+      "https://www.faros.ai/company"
+    ],
+    "checked_at": "2026-12-01T06:44:21.685133+00:00",
+    "status": "completed",
+    "errors": [],
+    "ai_enabled": false,
+    "research_method": "manual_primary_source_review",
+    "missing_fields": [
+      "email"
+    ],
+    "collection_method": "primary_source_review"
+  },
+  {
+    "company_name": "HCLTech",
+    "record": {
+      "ceo": "C Vijayakumar",
+      "company_name": "HCLTech",
+      "cto": "Vijay Guntur",
+      "email": "",
+      "website": "https://www.hcltech.com/databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "C Vijayakumar",
+        "quote": "C Vijayakumar Chief Executive Officer & Managing Director",
+        "url": "https://www.hcltech.com/leadership"
+      },
+      "cto": {
+        "value": "Vijay Guntur",
+        "quote": "Vijay Guntur Chief Technology Officer and Head of Ecosystems",
+        "url": "https://www.hcltech.com/leadership"
+      }
+    },
+    "seed_website": "https://www.hcltech.com/databricks",
+    "source_urls": [
+      "https://www.hcltech.com/leadership"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329772+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "email"
+    ],
+    "research_notes": [],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Infosys",
+    "record": {
+      "ceo": "Salil Parekh",
+      "company_name": "Infosys",
+      "cto": "Mohammed Rafee Tarafdar",
+      "email": "askus@infosys.com",
+      "website": "https://www.infosys.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Salil Parekh",
+        "quote": "Salil Parekh Chief Executive Officer & Managing Director",
+        "url": "https://www.infosys.com/about/management-profiles.html"
+      },
+      "cto": {
+        "value": "Mohammed Rafee Tarafdar",
+        "quote": "Mohammed Rafee Tarafdar, Chief Technology Officer",
+        "url": "https://www.infosys.com/investors/investor-services/investor-calendar-fy-27.html"
+      },
+      "email": {
+        "value": "askus@infosys.com",
+        "quote": "askus@infosys.com",
+        "url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-25.pdf"
+      },
+      "website": {
+        "value": "https://www.infosys.com/",
+        "quote": "Website www.infosys.com",
+        "url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-25.pdf"
+      }
+    },
+    "seed_website": "",
+    "source_urls": [
+      "https://www.infosys.com/about/management-profiles.html",
+      "https://www.infosys.com/investors/investor-services/investor-calendar-fy-27.html",
+      "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-25.pdf"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329796+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "research_notes": [],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "IBM",
+    "record": {
+      "ceo": "Arvind Krishna",
+      "company_name": "IBM",
+      "cto": "",
+      "email": "",
+      "website": "https://www.ibm.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Arvind Krishna",
+        "quote": "Arvind Krishna Chairman, President and Chief Executive Officer, IBM",
+        "url": "https://newsroom.ibm.com/executive-bios"
+      },
+      "website": {
+        "value": "https://www.ibm.com/",
+        "quote": "Arvind Krishna, Chairman, President and Chief Executive Officer",
+        "url": "https://www.ibm.com/investor/governance/senior-leadership"
+      }
+    },
+    "seed_website": "",
+    "source_urls": [
+      "https://newsroom.ibm.com/executive-bios",
+      "https://www.ibm.com/investor/governance/senior-leadership"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329803+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto",
+      "email"
+    ],
+    "research_notes": [
+      "Regional and divisional CTO titles excluded; no single company-wide CTO verified."
+    ],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Impetus",
+    "record": {
+      "ceo": "Nachiket Deshpande",
+      "company_name": "Impetus",
+      "cto": "",
+      "email": "inquiry@impetus.com",
+      "website": "https://www.leaplogic.io/migration-to-databricks.html"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Nachiket Deshpande",
+        "quote": "Nachiket Deshpande Chief Executive Officer",
+        "url": "https://www.impetus.com/about/meet-our-team/"
+      },
+      "email": {
+        "value": "inquiry@impetus.com",
+        "quote": "write to us at inquiry(at)impetus(dot)com (inquiry@impetus.com).",
+        "url": "https://www.impetus.com/resources/blog/10-step-approach-to-migrate-confluent-kafka-to-amazon-msk-for-a-b2b-digital-sales-leader/"
+      }
+    },
+    "seed_website": "https://www.leaplogic.io/migration-to-databricks.html",
+    "source_urls": [
+      "https://www.impetus.com/about/meet-our-team/",
+      "https://www.impetus.com/resources/blog/10-step-approach-to-migrate-confluent-kafka-to-amazon-msk-for-a-b2b-digital-sales-leader/"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329827+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "research_notes": [],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "JetBrains",
+    "record": {
+      "ceo": "Kirill Skrygan",
+      "company_name": "JetBrains",
+      "cto": "",
+      "email": "sales@jetbrains.com",
+      "website": "https://plugins.jetbrains.com/plugin/24359-databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Kirill Skrygan",
+        "quote": "Kirill Skrygan CEO",
+        "url": "https://www.jetbrains.com/company/commitment/"
+      },
+      "email": {
+        "value": "sales@jetbrains.com",
+        "quote": "Email: sales@jetbrains.com",
+        "url": "https://www.jetbrains.com/company/contacts/"
+      }
+    },
+    "seed_website": "https://plugins.jetbrains.com/plugin/24359-databricks",
+    "source_urls": [
+      "https://www.jetbrains.com/company/commitment/",
+      "https://www.jetbrains.com/company/contacts/"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329846+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "research_notes": [
+      "Vlad Tankov CTO title scoped to JetBrains Agent Systems; excluded as company-wide CTO."
+    ],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "John Snow Labs",
+    "record": {
+      "ceo": "David Talby",
+      "company_name": "John Snow Labs",
+      "cto": "Veysel Kocaman",
+      "email": "sales@johnsnowlabs.com",
+      "website": "https://nlp.johnsnowlabs.com/databricks_solution_accelerators"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "David Talby",
+        "quote": "David Talby Chief Executive Officer",
+        "url": "https://www.johnsnowlabs.com/our-story/"
+      },
+      "cto": {
+        "value": "Veysel Kocaman",
+        "quote": "Veysel Kocaman Chief Technology Officer",
+        "url": "https://www.johnsnowlabs.com/our-story/"
+      },
+      "email": {
+        "value": "sales@johnsnowlabs.com",
+        "quote": "Please email us with those details at sales@johnsnowlabs.com to get a custom quote.",
+        "url": "https://www.johnsnowlabs.com/install/"
+      }
+    },
+    "seed_website": "https://nlp.johnsnowlabs.com/databricks_solution_accelerators",
+    "source_urls": [
+      "https://www.johnsnowlabs.com/our-story/",
+      "https://www.johnsnowlabs.com/install/"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329861+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "research_notes": [],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "KNIME",
+    "record": {
+      "ceo": "Trevor Kaufman",
+      "company_name": "KNIME",
+      "cto": "",
+      "email": "info@knime.com",
+      "website": "https://www.knime.com/knime-for-databricks-users"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Trevor Kaufman",
+        "quote": "CEO is Trevor Kaufman.",
+        "url": "https://www.knime.com/imprint"
+      },
+      "email": {
+        "value": "info@knime.com",
+        "quote": "contact us via info@knime.com.",
+        "url": "https://www.knime.com/imprint"
+      }
+    },
+    "seed_website": "https://www.knime.com/knime-for-databricks-users",
+    "source_urls": [
+      "https://www.knime.com/imprint"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329875+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "research_notes": [
+      "VP tech is not treated as CTO."
+    ],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Kyndryl Inc (HQ)",
+    "record": {
+      "ceo": "Martin Schroeter",
+      "company_name": "Kyndryl Inc (HQ)",
+      "cto": "Antoine Shagoury",
+      "email": "sales@kyndryl.com",
+      "website": "https://www.kyndryl.com/us/en/about-us/alliances/databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Martin Schroeter",
+        "quote": "Martin Schroeter Chairman and Chief Executive Officer",
+        "url": "https://www.kyndryl.com/in/en/about-us/news/press-resources"
+      },
+      "cto": {
+        "value": "Antoine Shagoury",
+        "quote": "Antoine Shagoury Chief Technology Officer",
+        "url": "https://www.kyndryl.com/in/en/about-us/news/press-resources"
+      },
+      "email": {
+        "value": "sales@kyndryl.com",
+        "quote": "sales@kyndryl.com To know more about Kyndryl services",
+        "url": "https://www.kyndryl.com/in/en/about-us/contact-us"
+      }
+    },
+    "seed_website": "https://www.kyndryl.com/us/en/about-us/alliances/databricks",
+    "source_urls": [
+      "https://www.kyndryl.com/in/en/about-us/news/press-resources",
+      "https://www.kyndryl.com/in/en/about-us/contact-us"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329889+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "research_notes": [],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "LangChain",
+    "record": {
+      "ceo": "Harrison Chase",
+      "company_name": "LangChain",
+      "cto": "Ankush Gola",
+      "email": "hello@langchain.dev",
+      "website": "https://www.langchain.com/langsmith"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Harrison Chase",
+        "quote": "Harrison Chase Co-founder & CEO",
+        "url": "https://interrupt.langchain.com/"
+      },
+      "cto": {
+        "value": "Ankush Gola",
+        "quote": "Ankush Gola Co-founder & CTO",
+        "url": "https://interrupt.langchain.com/"
+      },
+      "email": {
+        "value": "hello@langchain.dev",
+        "quote": "For any additional questions or feedback, email us at hello@langchain.dev.",
+        "url": "https://www.langchain.com/blog/august-2026-langchain-newsletter"
+      }
+    },
+    "seed_website": "https://www.langchain.com/langsmith",
+    "source_urls": [
+      "https://interrupt.langchain.com/",
+      "https://www.langchain.com/blog/august-2026-langchain-newsletter"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329902+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "research_notes": [],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "LlamaIndex",
+    "record": {
+      "ceo": "Jerry Liu",
+      "company_name": "LlamaIndex",
+      "cto": "",
+      "email": "sales@runllama.ai",
+      "website": "https://www.llamaindex.ai/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Jerry Liu",
+        "quote": "Jerry Liu CEO & Co-Founder",
+        "url": "https://www.llamaindex.ai/data-processing-addendum"
+      },
+      "email": {
+        "value": "sales@runllama.ai",
+        "quote": "To ask about an Enterprise contract, contact sales@runllama.ai.",
+        "url": "https://developers.llamaindex.ai/llamaparse/general/billing/"
+      }
+    },
+    "seed_website": "https://www.llamaindex.ai/",
+    "source_urls": [
+      "https://www.llamaindex.ai/data-processing-addendum",
+      "https://developers.llamaindex.ai/llamaparse/general/billing/"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329918+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "research_notes": [
+      "Simon Suo CTO not verified in current company-owned source; left blank."
+    ],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Labelbox",
+    "record": {
+      "ceo": "Manu Sharma",
+      "company_name": "Labelbox",
+      "cto": "",
+      "email": "",
+      "website": "https://labelbox.com/blog/announcing-labelbox-on-databricks-partner-connect/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Manu Sharma",
+        "quote": "Manu Sharma Co-founder & CEO",
+        "url": "https://labelbox.com/company/about/"
+      }
+    },
+    "seed_website": "https://labelbox.com/blog/announcing-labelbox-on-databricks-partner-connect/",
+    "source_urls": [
+      "https://labelbox.com/company/about/"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329932+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto",
+      "email"
+    ],
+    "research_notes": [
+      "CTO not verified from current company-owned pages; security mailbox excluded from generic business email."
+    ],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Lovelytics",
+    "record": {
+      "ceo": "Scott Love",
+      "company_name": "Lovelytics",
+      "cto": "Alex Wiss",
+      "email": "LoveYourData@lovelytics.com",
+      "website": "https://lovelytics.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Scott Love",
+        "quote": "Scott Love Founder & CEO",
+        "url": "https://lovelytics.com/about-us/"
+      },
+      "cto": {
+        "value": "Alex Wiss",
+        "quote": "Alex Wiss Chief Technology Officer",
+        "url": "https://lovelytics.com/about-us/"
+      },
+      "email": {
+        "value": "LoveYourData@lovelytics.com",
+        "quote": "LoveYourData@lovelytics.com",
+        "url": "https://lovelytics.com/contact-us/"
+      }
+    },
+    "seed_website": "https://lovelytics.com/",
+    "source_urls": [
+      "https://lovelytics.com/about-us/",
+      "https://lovelytics.com/contact-us/"
+    ],
+    "checked_at": "2026-12-01T06:43:27.329945+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "research_notes": [
+      "Current company About page explicitly retains subsidiary CEO and CTO despite 2026 CDW acquisition."
+    ],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Matillion",
+    "record": {
+      "ceo": "Girish Pancha",
+      "company_name": "Matillion",
+      "cto": "Ed Thompson",
+      "email": "sales@matillion.com",
+      "website": "https://www.matillion.com/technology/lakehouse/databricks/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Girish Pancha",
+        "quote": "Girish Pancha, Chief Executive Officer, Matillion",
+        "url": "https://www.matillion.com/news/matillion-appoints-mike-boyarski-as-chief-marketing-officer"
+      },
+      "cto": {
+        "value": "Ed Thompson",
+        "quote": "Three Non-Negotiables of Agentic AI - Ed Thompson, Matillion CTO and Co-Founder",
+        "url": "https://www.matillion.com/video/three-non-negotiables-of-agentic-ai-data-engineering"
+      },
+      "email": {
+        "value": "sales@matillion.com",
+        "quote": "Contact sales@matillion.com to ask about Matillion ETL.",
+        "url": "https://www.matillion.com/uploads/pdf/METL-V2-1.pdf"
+      }
+    },
+    "seed_website": "https://www.matillion.com/technology/lakehouse/databricks/",
+    "source_urls": [
+      "https://www.matillion.com/news/matillion-appoints-mike-boyarski-as-chief-marketing-officer",
+      "https://www.matillion.com/video/three-non-negotiables-of-agentic-ai-data-engineering",
+      "https://www.matillion.com/uploads/pdf/METL-V2-1.pdf"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930579+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "CEO verified against November 23, 2026 announcement; Matthew Scullion superseded. CTO profile redirects; official video retains explicit title.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "MinIO",
+    "record": {
+      "ceo": "Garima Kapoor",
+      "company_name": "MinIO",
+      "cto": "Ugur Tigli",
+      "email": "sales@min.io",
+      "website": "https://www.min.io/partners/databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Garima Kapoor",
+        "quote": "Garima Kapoor Co-Founder and Co-CEO",
+        "url": "https://www.min.io/about"
+      },
+      "cto": {
+        "value": "Ugur Tigli",
+        "quote": "Ugur Tigli / CTO, MinIO",
+        "url": "https://www.databricks.com/dataaisummit/speaker/ugur-tigli"
+      },
+      "email": {
+        "value": "sales@min.io",
+        "quote": "Reach out on sales@min.io for commercial options.",
+        "url": "https://github.com/minio/minio/discussions/20309"
+      }
+    },
+    "seed_website": "https://www.min.io/partners/databricks",
+    "source_urls": [
+      "https://www.min.io/about",
+      "https://www.databricks.com/dataaisummit/speaker/ugur-tigli",
+      "https://github.com/minio/minio/discussions/20309"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930612+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Garima Kapoor and Anand Babu Periasamy both listed as co-CEOs; selected Garima. CTO verified by official Databricks 2026 speaker page. Email published by MinIO maintainer in official project.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "MongoDB",
+    "record": {
+      "ceo": "Dev Ittycheria",
+      "company_name": "MongoDB",
+      "cto": "Jim Scharf",
+      "email": "sales@mongodb.com",
+      "website": "https://www.mongodb.com/partners/databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Dev Ittycheria",
+        "quote": "Dev Ittycheria, President & CEO (Interim)",
+        "url": "https://www.mongodb.com/company/leadership"
+      },
+      "cto": {
+        "value": "Jim Scharf",
+        "quote": "Jim Scharf, Chief Technology Officer",
+        "url": "https://www.mongodb.com/company/leadership"
+      },
+      "email": {
+        "value": "sales@mongodb.com",
+        "quote": "mongodb.com or contact us at sales@mongodb.com.",
+        "url": "https://s3.amazonaws.com/info-mongodb-com/MongoDB_Security_Datasheet.pdf"
+      }
+    },
+    "seed_website": "https://www.mongodb.com/partners/databricks",
+    "source_urls": [
+      "https://www.mongodb.com/company/leadership",
+      "https://s3.amazonaws.com/info-mongodb-com/MongoDB_Security_Datasheet.pdf"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930625+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Interim CEO; CJ Desai superseded by September 2026 transition.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Monte Carlo",
+    "record": {
+      "ceo": "Barr Moses",
+      "company_name": "Monte Carlo",
+      "cto": "Lior Gavish",
+      "email": "info@montecarlodata.com",
+      "website": "https://www.montecarlodata.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Barr Moses",
+        "quote": "Barr Moses, CEO & Co-Founder of Monte Carlo",
+        "url": "https://montecarlo.ai/barr-moses-bio"
+      },
+      "cto": {
+        "value": "Lior Gavish",
+        "quote": "Lior Gavish, CTO and Co-Founder of Monte Carlo",
+        "url": "https://montecarlo.ai/impact-2021-the-rise-of-data-observability"
+      },
+      "email": {
+        "value": "info@montecarlodata.com",
+        "quote": "please email info@montecarlodata.com to file a report.",
+        "url": "https://montecarlo.ai/report-issues"
+      }
+    },
+    "seed_website": "https://www.montecarlodata.com/",
+    "source_urls": [
+      "https://montecarlo.ai/barr-moses-bio",
+      "https://montecarlo.ai/impact-2021-the-rise-of-data-observability",
+      "https://montecarlo.ai/report-issues"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930635+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Website retained canonical directory seed although official current site redirects to montecarlo.ai. CTO company event evidence corroborated by current official company LinkedIn post https://www.linkedin.com/posts/monte-carlo-ai_how-to-make-claude-a-trusted-analyst-for-activity-7457093867008458753-X6ks (Our CTO Lior Gavish). Generic info email currently published for ethics reporting; older marketplace copy also described pricing inquiries.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Neo4j",
+    "record": {
+      "ceo": "Emil Eifrem",
+      "company_name": "Neo4j",
+      "cto": "Philip Rathle",
+      "email": "info@neo4j.com",
+      "website": "https://neo4j.com/partners/databricks/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Emil Eifrem",
+        "quote": "Emil Eifrem Chief Executive Officer Sweden",
+        "url": "https://neo4j.com/leadership/"
+      },
+      "cto": {
+        "value": "Philip Rathle",
+        "quote": "Philip Rathle Chief Technology Officer USA",
+        "url": "https://neo4j.com/leadership/"
+      },
+      "email": {
+        "value": "info@neo4j.com",
+        "quote": "Questions about Neo4j? Contact us around the globe: info@neo4j.com",
+        "url": "https://go.neo4j.com/rs/710-RRC-335/images/Neo4j-Real-Time%20Recommendations-datasheet.pdf"
+      }
+    },
+    "seed_website": "https://neo4j.com/partners/databricks/",
+    "source_urls": [
+      "https://neo4j.com/leadership/",
+      "https://go.neo4j.com/rs/710-RRC-335/images/Neo4j-Real-Time%20Recommendations-datasheet.pdf"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930644+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "New Relic",
+    "record": {
+      "ceo": "Nandini Ramani",
+      "company_name": "New Relic",
+      "cto": "Michael Frendo",
+      "email": "PR@newrelic.com",
+      "website": "https://newrelic.com/instant-observability/databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Nandini Ramani",
+        "quote": "Nandini Ramani Chief Executive Officer",
+        "url": "https://newrelic.com/about/leadership"
+      },
+      "cto": {
+        "value": "Michael Frendo",
+        "quote": "Michael Frendo Chief Technology Officer",
+        "url": "https://newrelic.com/about/leadership"
+      },
+      "email": {
+        "value": "PR@newrelic.com",
+        "quote": "Media Contact New Relic, Inc. PR@newrelic.com",
+        "url": "https://newrelic.com/about/newsroom"
+      }
+    },
+    "seed_website": "https://newrelic.com/instant-observability/databricks",
+    "source_urls": [
+      "https://newrelic.com/about/leadership",
+      "https://newrelic.com/about/newsroom"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930655+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "CEO appointed October 1, 2026; Ashan Willy superseded. Published email is a general media contact.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Nexla",
+    "record": {
+      "ceo": "Saket Saurabh",
+      "company_name": "Nexla",
+      "cto": "Amey Desai",
+      "email": "info@nexla.com",
+      "website": "https://nexla.com/partners/databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Saket Saurabh",
+        "quote": "Saket Saurabh CEO & Co-founder",
+        "url": "https://nexla.com/about/"
+      },
+      "cto": {
+        "value": "Amey Desai",
+        "quote": "Amey Desai CTO at Nexla",
+        "url": "https://nexla.com/author/amey-desai/"
+      },
+      "email": {
+        "value": "info@nexla.com",
+        "quote": "Contact: info@nexla.com",
+        "url": "https://nexla.com/n3x_ctx/uploads/2024/03/Nexla-Poshmark-Case-Study-1.pdf"
+      }
+    },
+    "seed_website": "https://nexla.com/partners/databricks",
+    "source_urls": [
+      "https://nexla.com/about/",
+      "https://nexla.com/author/amey-desai/",
+      "https://nexla.com/n3x_ctx/uploads/2024/03/Nexla-Poshmark-Case-Study-1.pdf"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930663+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "About page current title labels Avinash Shahdadpuri CRO but retains stale first-person CTO biography. Current leadership list and Amey author bio identify Amey Desai as CTO.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Onehouse",
+    "record": {
+      "ceo": "Vinoth Chandar",
+      "company_name": "Onehouse",
+      "cto": "",
+      "email": "gtm@onehouse.ai",
+      "website": "https://www.onehouse.ai/integrations/databricks"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Vinoth Chandar",
+        "quote": "Vinoth Chandar CEO & Founder",
+        "url": "https://www.onehouse.ai/about-us"
+      },
+      "email": {
+        "value": "gtm@onehouse.ai",
+        "quote": "reach out to gtm@onehouse.ai to start a free trial.",
+        "url": "https://www.onehouse.ai/blog/onehouse-2025-year-in-review"
+      }
+    },
+    "seed_website": "https://www.onehouse.ai/integrations/databricks",
+    "source_urls": [
+      "https://www.onehouse.ai/about-us",
+      "https://www.onehouse.ai/blog/onehouse-2025-year-in-review"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930670+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "notes": "Official leadership lists platform and engineering heads, no explicit CTO found.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "OneTrust",
+    "record": {
+      "ceo": "John Heyman",
+      "company_name": "OneTrust",
+      "cto": "DV Lamba",
+      "email": "media@onetrust.com",
+      "website": "https://www.onetrust.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "John Heyman",
+        "quote": "John Heyman CEO & Board Member",
+        "url": "https://www.onetrust.com/about-us/"
+      },
+      "cto": {
+        "value": "DV Lamba",
+        "quote": "DV Lamba Chief Product & Technology Officer",
+        "url": "https://www.onetrust.com/about-us/"
+      },
+      "email": {
+        "value": "media@onetrust.com",
+        "quote": "Media: media@onetrust.com",
+        "url": "https://www.onetrust.com/forms/contact-us/"
+      }
+    },
+    "seed_website": "https://www.onetrust.com/",
+    "source_urls": [
+      "https://www.onetrust.com/about-us/",
+      "https://www.onetrust.com/forms/contact-us/"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930677+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Combined chief product and technology role explicitly published. General media email; sales contact is a form. Kabir Barday now founder, superseded as CEO.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "OutSystems",
+    "record": {
+      "ceo": "Woodson Martin",
+      "company_name": "OutSystems",
+      "cto": "Luis Blando",
+      "email": "info@outsystems.com",
+      "website": "https://www.outsystems.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Woodson Martin",
+        "quote": "Woodson Martin Chief Executive Officer",
+        "url": "https://www.outsystems.com/company"
+      },
+      "cto": {
+        "value": "Luis Blando",
+        "quote": "Luis Blando Chief Product and Technology Officer",
+        "url": "https://www.outsystems.com/company"
+      },
+      "email": {
+        "value": "info@outsystems.com",
+        "quote": "Email: info@outsystems.com",
+        "url": "https://www.outsystems.com/-/media/files/generic/user-groups/outsystems-user-groups-code-of-conduct.pdf"
+      }
+    },
+    "seed_website": "https://www.outsystems.com/",
+    "source_urls": [
+      "https://www.outsystems.com/company",
+      "https://www.outsystems.com/-/media/files/generic/user-groups/outsystems-user-groups-code-of-conduct.pdf"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930683+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Explicit combined product and technology chief role. Paulo Rosado now founder and chairman.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Plotly",
+    "record": {
+      "ceo": "Jim McIntosh",
+      "company_name": "Plotly",
+      "cto": "",
+      "email": "sales@plotly.com",
+      "website": "https://plotly.com/dash/databricks-integration/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Jim McIntosh",
+        "quote": "Jim McIntosh CEO",
+        "url": "https://plotly.com/about-us/"
+      },
+      "email": {
+        "value": "sales@plotly.com",
+        "quote": "\"email\": \"sales@plotly.com\"",
+        "url": "https://github.com/plotly/plotly.js/blob/main/composer.json"
+      }
+    },
+    "seed_website": "https://plotly.com/dash/databricks-integration/",
+    "source_urls": [
+      "https://plotly.com/about-us/",
+      "https://github.com/plotly/plotly.js/blob/main/composer.json"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930691+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "notes": "Current official leadership has VP Engineering but no CTO. Former CTO Alex Johnson not used (his public GitHub says Former CTO).",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Posit",
+    "record": {
+      "ceo": "Tareef Kawaf",
+      "company_name": "Posit",
+      "cto": "Joe Cheng",
+      "email": "sales@posit.co",
+      "website": "https://posit.co/use-cases/databricks/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Tareef Kawaf",
+        "quote": "Fireside Chat with Posit's CEO, Tareef Kawaf",
+        "url": "https://posit.co/product-demo/blueprint-responsible-genai"
+      },
+      "cto": {
+        "value": "Joe Cheng",
+        "quote": "Joe Cheng CTO at Posit, PBC",
+        "url": "https://opensource.posit.co/people/joe-cheng/"
+      },
+      "email": {
+        "value": "sales@posit.co",
+        "quote": "please drop us a line at sales@posit.co or schedule a time to chat.",
+        "url": "https://posit.co/blog/2023-posit-year-in-review"
+      }
+    },
+    "seed_website": "https://posit.co/use-cases/databricks/",
+    "source_urls": [
+      "https://posit.co/product-demo/blueprint-responsible-genai",
+      "https://opensource.posit.co/people/joe-cheng/",
+      "https://posit.co/blog/2023-posit-year-in-review"
+    ],
+    "checked_at": "2026-12-01T06:42:19.930698+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Current CEO Tareef Kawaf; older JJ Allaire CEO biographies superseded (now founder and executive chair).",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Redis",
+    "record": {
+      "company_name": "Redis",
+      "ceo": "Rowan Trollope",
+      "cto": "Benjamin Renaud",
+      "email": "sales@redis.com",
+      "website": "https://redis.io/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://redis.io/",
+        "quote": "https://redis.io/partners/databricks/",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "Rowan Trollope",
+        "quote": "Rowan Trollope Chief Executive Officer",
+        "url": "https://redis.io/company/"
+      },
+      "cto": {
+        "value": "Benjamin Renaud",
+        "quote": "Benjamin Renaud Chief Technology Officer",
+        "url": "https://redis.io/company/"
+      },
+      "email": {
+        "value": "sales@redis.com",
+        "quote": "or by contacting us at sales@redis.com.",
+        "url": "https://redis.io/legal/redis-software-trial-terms/"
+      }
+    },
+    "seed_website": "https://redis.io/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://redis.io/company/",
+      "https://redis.io/legal/redis-software-trial-terms/"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210012+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Current leadership page identifies Benjamin Renaud as CTO; older third-party sources still list Yiftach Shoolman.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Redpanda",
+    "record": {
+      "company_name": "Redpanda",
+      "ceo": "Alexander Gallego",
+      "cto": "Tyler Akidau",
+      "email": "press@redpanda.com",
+      "website": "https://www.redpanda.com/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://www.redpanda.com/",
+        "quote": "https://www.redpanda.com/",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "Alexander Gallego",
+        "quote": "Alexander Gallego Chief Executive Officer",
+        "url": "https://www.redpanda.com/about-us"
+      },
+      "cto": {
+        "value": "Tyler Akidau",
+        "quote": "Tyler Akidau Chief Technology Officer",
+        "url": "https://www.redpanda.com/about-us"
+      },
+      "email": {
+        "value": "press@redpanda.com",
+        "quote": "Contact us (press@redpanda.com)",
+        "url": "https://www.redpanda.com/press"
+      }
+    },
+    "seed_website": "https://www.redpanda.com/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://www.redpanda.com/about-us",
+      "https://www.redpanda.com/press"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210047+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Published generic press inbox; contact-sales page offers a form.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Replit",
+    "record": {
+      "company_name": "Replit",
+      "ceo": "Amjad Masad",
+      "cto": "Luis Héctor Chávez",
+      "email": "sales@replit.com",
+      "website": "https://replit.com/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://replit.com/",
+        "quote": "https://replit.com/partners/databricks",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "Amjad Masad",
+        "quote": "Amjad Masad Co-Founder & CEO",
+        "url": "https://replit.com/about"
+      },
+      "cto": {
+        "value": "Luis Héctor Chávez",
+        "quote": "Luis Héctor Chávez Chief Technology Officer",
+        "url": "https://replit.com/about"
+      },
+      "email": {
+        "value": "sales@replit.com",
+        "quote": "Enable JavaScript and reload, or email sales@replit.com.",
+        "url": "https://replit.com/enterprise"
+      }
+    },
+    "seed_website": "https://replit.com/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://replit.com/about",
+      "https://replit.com/enterprise"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210058+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Retool",
+    "record": {
+      "company_name": "Retool",
+      "ceo": "David Hsu",
+      "cto": "Anthony Guo",
+      "email": "support@retool.com",
+      "website": "https://retool.com/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://retool.com/",
+        "quote": "https://retool.com/integrations/databricks",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "David Hsu",
+        "quote": "David Hsu Founder and CEO @ Retool",
+        "url": "https://retool.com/blog/author/david-hsu"
+      },
+      "cto": {
+        "value": "Anthony Guo",
+        "quote": "Anthony Guo CTO and Cofounder, Retool",
+        "url": "https://events.retool.com/summit2025/home"
+      },
+      "email": {
+        "value": "support@retool.com",
+        "quote": "Get assistance: support@retool.com",
+        "url": "https://docs.retool.com/support"
+      }
+    },
+    "seed_website": "https://retool.com/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://retool.com/blog/author/david-hsu",
+      "https://events.retool.com/summit2025/home",
+      "https://docs.retool.com/support"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210067+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "CTO explicitly listed on official 2025 summit page. Generic billing/account administration support inbox. Jean-Denis Greze on about page is a customer testimonial identifying him as Plaid CTO, not Retool CTO.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Reltio",
+    "record": {
+      "company_name": "Reltio",
+      "ceo": "Manish Sood",
+      "cto": "",
+      "email": "sales@reltio.com",
+      "website": "https://www.reltio.com/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://www.reltio.com/",
+        "quote": "https://www.reltio.com/resources/press-releases/reltio-and-databricks-partner-to-deliver-trusted-data-to-fuel-ai-initiatives-across-the-enterprise/",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "Manish Sood",
+        "quote": "Manish Sood, CEO & Founder",
+        "url": "https://www.reltio.com/team/"
+      },
+      "email": {
+        "value": "sales@reltio.com",
+        "quote": "Email: sales@reltio.com",
+        "url": "https://www.reltio.com/"
+      }
+    },
+    "seed_website": "https://www.reltio.com/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://www.reltio.com/team/",
+      "https://www.reltio.com/"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210075+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "notes": "Current leadership page does not identify a Reltio CTO. Ansh Kanwar is CPO and his CTO reference is a prior LogMeIn role; not substituted.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Sigma Computing",
+    "record": {
+      "company_name": "Sigma Computing",
+      "ceo": "Mike Palmer",
+      "cto": "Rob Woollen",
+      "email": "press@sigmacomputing.com",
+      "website": "https://www.sigmacomputing.com/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://www.sigmacomputing.com/",
+        "quote": "https://www.sigmacomputing.com/partners/partners-databricks",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "Mike Palmer",
+        "quote": "Mike Palmer CEO",
+        "url": "https://www.sigmacomputing.com/company"
+      },
+      "cto": {
+        "value": "Rob Woollen",
+        "quote": "Rob Woollen CTO/Co-founder",
+        "url": "https://www.sigmacomputing.com/company"
+      },
+      "email": {
+        "value": "press@sigmacomputing.com",
+        "quote": "Press contact press@sigmacomputing.com",
+        "url": "https://www.sigmacomputing.com/company/newsroom"
+      }
+    },
+    "seed_website": "https://www.sigmacomputing.com/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://www.sigmacomputing.com/company",
+      "https://www.sigmacomputing.com/company/newsroom"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210083+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Published generic press inbox.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Snorkel AI",
+    "record": {
+      "company_name": "Snorkel AI",
+      "ceo": "Alex Ratner",
+      "cto": "Jimmy Hillis",
+      "email": "info@snorkel.ai",
+      "website": "https://snorkel.ai/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://snorkel.ai/",
+        "quote": "https://snorkel.ai/partners/databricks/",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "Alex Ratner",
+        "quote": "Alex Ratner Co-Founder & CEO, Snorkel AI",
+        "url": "https://snorkel.ai/author/alex-ratner/"
+      },
+      "cto": {
+        "value": "Jimmy Hillis",
+        "quote": "Jimmy Hillis Chief Technology Officer",
+        "url": "https://snorkel.ai/author/jimmy-hillis/"
+      },
+      "email": {
+        "value": "info@snorkel.ai",
+        "quote": "General For general inquiries reach out to us at info@snorkel.ai.",
+        "url": "https://snorkel.ai/contact/"
+      }
+    },
+    "seed_website": "https://snorkel.ai/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://snorkel.ai/author/alex-ratner/",
+      "https://snorkel.ai/author/jimmy-hillis/",
+      "https://snorkel.ai/contact/"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210089+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Soda",
+    "record": {
+      "company_name": "Soda",
+      "ceo": "Maarten Masschelein",
+      "cto": "Tom Baeyens",
+      "email": "info@soda.io",
+      "website": "https://www.soda.io/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://www.soda.io/",
+        "quote": "https://www.soda.io/integrations/databricks",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "Maarten Masschelein",
+        "quote": "Hosted by Maarten Masschelein Our co‑founder and CEO walks through every launch, live.",
+        "url": "https://launch.soda.io/"
+      },
+      "cto": {
+        "value": "Tom Baeyens",
+        "quote": "Tom Baeyens CTO and Co-founder at Soda",
+        "url": "https://soda.io/blog/implementing-data-contracts-at-scale"
+      },
+      "email": {
+        "value": "info@soda.io",
+        "quote": "Contact us Soda Data, Inc. 70 W. Madison St., Suite 5750 Chicago, IL 60602-4213 info@soda.io",
+        "url": "https://soda.io/company"
+      }
+    },
+    "seed_website": "https://www.soda.io/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://launch.soda.io/",
+      "https://soda.io/blog/implementing-data-contracts-at-scale",
+      "https://soda.io/company"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210095+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Tamr",
+    "record": {
+      "company_name": "Tamr",
+      "ceo": "Anthony Deighton",
+      "cto": "Alex Pagan",
+      "email": "help@tamr.com",
+      "website": "https://www.tamr.com/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://www.tamr.com/",
+        "quote": "https://www.tamr.com/",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "Anthony Deighton",
+        "quote": "Led by CEO Anthony Deighton",
+        "url": "https://www.tamr.com/press-releases/tamr-secures-21-million-in-growth-equity-investment-led-by-volition-capital-to-accelerate-ai-native-master-data-management"
+      },
+      "cto": {
+        "value": "Alex Pagan",
+        "quote": "Alex Pagan, Tamr CTO",
+        "url": "https://www.tamr.com/press-releases/tamr-secures-21-million-in-growth-equity-investment-led-by-volition-capital-to-accelerate-ai-native-master-data-management"
+      },
+      "email": {
+        "value": "help@tamr.com",
+        "quote": "Contact Support (help@tamr.com)",
+        "url": "https://www.tamr.com/contact-tamr"
+      }
+    },
+    "seed_website": "https://www.tamr.com/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://www.tamr.com/press-releases/tamr-secures-21-million-in-growth-equity-investment-led-by-volition-capital-to-accelerate-ai-native-master-data-management",
+      "https://www.tamr.com/contact-tamr"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210101+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "October 14, 2026 official financing announcement names Alex Pagan as CTO, superseding older Daniel Bruckner references. Published customer-support inbox.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Tealium",
+    "record": {
+      "company_name": "Tealium",
+      "ceo": "Jeff Lunsford",
+      "cto": "Mike Anderson",
+      "email": "salesinfo@tealium.com",
+      "website": "https://tealium.com/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://tealium.com/",
+        "quote": "https://tealium.com/",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "Jeff Lunsford",
+        "quote": "Jeff Lunsford Chief Executive Officer",
+        "url": "https://tealium.com/company/leadership/"
+      },
+      "cto": {
+        "value": "Mike Anderson",
+        "quote": "Mike Anderson Founder & Chief Technology Officer",
+        "url": "https://tealium.com/company/leadership/"
+      },
+      "email": {
+        "value": "salesinfo@tealium.com",
+        "quote": "For custom pricing, EULA, or a private contract, please contact salesinfo@tealium.com for a private offer.",
+        "url": "https://aws.amazon.com/marketplace/pp/prodview-qafd6co4nw45g"
+      }
+    },
+    "seed_website": "https://tealium.com/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://tealium.com/company/leadership/",
+      "https://aws.amazon.com/marketplace/pp/prodview-qafd6co4nw45g"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210107+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Email is from the vendor-authored AWS Marketplace listing sold by Tealium.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "ThoughtSpot",
+    "record": {
+      "company_name": "ThoughtSpot",
+      "ceo": "Ketan Karkhanis",
+      "cto": "",
+      "email": "partners@thoughtspot.com",
+      "website": "https://www.thoughtspot.com/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://www.thoughtspot.com/",
+        "quote": "https://www.thoughtspot.com/databricks",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "Ketan Karkhanis",
+        "quote": "Ketan Karkhanis Chief Executive Officer, ThoughtSpot",
+        "url": "https://www.thoughtspot.com/team"
+      },
+      "email": {
+        "value": "partners@thoughtspot.com",
+        "quote": "To become a ThoughtSpot partner, start by contacting (partners@thoughtspot.com) us through our website.",
+        "url": "https://next.thoughtspot.us/partners"
+      }
+    },
+    "seed_website": "https://www.thoughtspot.com/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://www.thoughtspot.com/team",
+      "https://next.thoughtspot.us/partners"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210112+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "notes": "CTO left blank: latest team page identifies Amit Prakash only as co-founder, while older/evergreen articles use CTO; current company CTO not sufficiently confirmed. Generic partnership inbox found in official indexed page; subsequent page extraction timed out.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Tonic.ai",
+    "record": {
+      "company_name": "Tonic.ai",
+      "ceo": "Ian Coe",
+      "cto": "Andrew Colombi",
+      "email": "hello@tonic.ai",
+      "website": "https://www.tonic.ai/"
+    },
+    "evidence": {
+      "website": {
+        "value": "https://www.tonic.ai/",
+        "quote": "https://www.tonic.ai/integrations",
+        "url": "https://www.databricks.com/en-partners-assets/data/partner/all/en.json"
+      },
+      "ceo": {
+        "value": "Ian Coe",
+        "quote": "Ian Coe Co-founder and CEO",
+        "url": "https://www.tonic.ai/about"
+      },
+      "cto": {
+        "value": "Andrew Colombi",
+        "quote": "Andrew Colombi Co-founder and CTO",
+        "url": "https://www.tonic.ai/about"
+      },
+      "email": {
+        "value": "hello@tonic.ai",
+        "quote": "Email us hello@tonic.ai",
+        "url": "https://www.tonic.ai/contact"
+      }
+    },
+    "seed_website": "https://www.tonic.ai/",
+    "source_urls": [
+      "https://www.databricks.com/en-partners-assets/data/partner/all/en.json",
+      "https://www.tonic.ai/about",
+      "https://www.tonic.ai/contact"
+    ],
+    "checked_at": "2026-12-01T06:42:23.210119+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "UiPath",
+    "record": {
+      "ceo": "Daniel Dines",
+      "company_name": "UiPath",
+      "cto": "Raghu Malpani",
+      "email": "paris@uipath.com",
+      "website": "https://www.uipath.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Daniel Dines",
+        "quote": "Daniel Dines\nFounder and CEO",
+        "url": "https://www.uipath.com/about-us/leadership"
+      },
+      "cto": {
+        "value": "Raghu Malpani",
+        "quote": "Raghu Malpani\nChief Product & Technology Officer",
+        "url": "https://www.uipath.com/about-us/leadership"
+      },
+      "email": {
+        "value": "paris@uipath.com",
+        "quote": "paris@uipath.com",
+        "url": "https://www.uipath.com/about-us/offices"
+      },
+      "website": {
+        "value": "https://www.uipath.com/",
+        "quote": "UiPath is a validated Databricks technology partner",
+        "url": "https://www.uipath.com/platform/agentic-automation/ai-ecosystem/databricks"
+      }
+    },
+    "seed_website": "",
+    "source_urls": [
+      "https://www.uipath.com/about-us/leadership",
+      "https://www.uipath.com/about-us/offices",
+      "https://www.uipath.com/platform/agentic-automation/ai-ecosystem/databricks"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412219+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Paris office business mailbox; combined Chief Product & Technology Officer role.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Unisys Corporation",
+    "record": {
+      "ceo": "Mike Thomson",
+      "company_name": "Unisys Corporation",
+      "cto": "",
+      "email": "partners@unisys.com",
+      "website": "https://www.unisys.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Mike Thomson",
+        "quote": "Mike Thomson CEO and President of Unisys",
+        "url": "https://www.unisys.com/leadership/"
+      },
+      "email": {
+        "value": "partners@unisys.com",
+        "quote": "Contact: partners@unisys.com",
+        "url": "https://www.unisys.com/contact-us/other-inquiries/"
+      },
+      "website": {
+        "value": "https://www.unisys.com/",
+        "quote": "Unisys Corporation",
+        "url": "https://www.unisys.com/leadership/"
+      }
+    },
+    "seed_website": "https://www.unisys.com/",
+    "source_urls": [
+      "https://www.unisys.com/leadership/",
+      "https://www.unisys.com/contact-us/other-inquiries/"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412269+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "notes": "No current corporate CTO identified on official leadership page; partner program mailbox.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Unravel Data",
+    "record": {
+      "ceo": "Kunal Agarwal",
+      "company_name": "Unravel Data",
+      "cto": "Shivnath Babu",
+      "email": "solutions@unraveldata.com",
+      "website": "https://www.unraveldata.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Kunal Agarwal",
+        "quote": "Kunal Agarwal\nCo-founder, CEO",
+        "url": "https://www.unraveldata.com/company"
+      },
+      "cto": {
+        "value": "Shivnath Babu",
+        "quote": "Shivnath Babu\nCo-founder, President & CTO",
+        "url": "https://www.unraveldata.com/company"
+      },
+      "email": {
+        "value": "solutions@unraveldata.com",
+        "quote": "If you don't see what you need, contact solutions@unraveldata.com.",
+        "url": "https://docs.unraveldata.com/"
+      },
+      "website": {
+        "value": "https://www.unraveldata.com/",
+        "quote": "Unravel Data",
+        "url": "https://www.unraveldata.com/company"
+      }
+    },
+    "seed_website": "https://www.unraveldata.com/",
+    "source_urls": [
+      "https://www.unraveldata.com/company",
+      "https://docs.unraveldata.com/"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412288+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Unstructured",
+    "record": {
+      "ceo": "Brian Raymond",
+      "company_name": "Unstructured",
+      "cto": "",
+      "email": "hello@unstructured.io",
+      "website": "https://unstructured.io/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Brian Raymond",
+        "quote": "Brian Raymond\nFounder and CEO, Unstructured",
+        "url": "https://unstructured.io/problems-we-solve"
+      },
+      "email": {
+        "value": "hello@unstructured.io",
+        "quote": "reach out to us at hello@unstructured.io.",
+        "url": "https://unstructured.io/blog/unstructured-s-commercial-saas-api?modal=contact-sales"
+      },
+      "website": {
+        "value": "https://unstructured.io/",
+        "quote": "Unstructured",
+        "url": "https://unstructured.io/problems-we-solve"
+      }
+    },
+    "seed_website": "https://unstructured.io/",
+    "source_urls": [
+      "https://unstructured.io/problems-we-solve",
+      "https://unstructured.io/blog/unstructured-s-commercial-saas-api?modal=contact-sales"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412298+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "notes": "No corporate CTO found in official sources. Mailbox published in official January 2024 commercial API article.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Varonis",
+    "record": {
+      "ceo": "Yaki Faitelson",
+      "company_name": "Varonis",
+      "cto": "David Bass",
+      "email": "sales@varonis.com",
+      "website": "https://www.varonis.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Yaki Faitelson",
+        "quote": "Yaki Faitelson\nCEO",
+        "url": "https://www.varonis.com/company/about-us"
+      },
+      "cto": {
+        "value": "David Bass",
+        "quote": "David Bass\nExecutive VP of Engineering & CTO",
+        "url": "https://www.varonis.com/company/about-us"
+      },
+      "email": {
+        "value": "sales@varonis.com",
+        "quote": "E sales@varonis.com",
+        "url": "https://info.varonis.com/hs-fs/hub/142972/file-534607237-pdf/docs/whitepapers/en/Whitepaper_-_Anatomy_of_a_Phish.pdf"
+      },
+      "website": {
+        "value": "https://www.varonis.com/",
+        "quote": "Varonis",
+        "url": "https://www.varonis.com/company/about-us"
+      }
+    },
+    "seed_website": "https://www.varonis.com/",
+    "source_urls": [
+      "https://www.varonis.com/company/about-us",
+      "https://info.varonis.com/hs-fs/hub/142972/file-534607237-pdf/docs/whitepapers/en/Whitepaper_-_Anatomy_of_a_Phish.pdf"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412307+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Current leadership page says Varonis is joining Proofpoint. Sales mailbox is publicly published in an older official whitepaper; current contact page uses forms.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Weaviate",
+    "record": {
+      "ceo": "Bob van Luijt",
+      "company_name": "Weaviate",
+      "cto": "Etienne Dilocker",
+      "email": "hello@weaviate.io",
+      "website": "https://weaviate.io/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Bob van Luijt",
+        "quote": "Bob van Luijt\nCEO",
+        "url": "https://weaviate.io/blog/authors"
+      },
+      "cto": {
+        "value": "Etienne Dilocker",
+        "quote": "Etienne Dilocker\nCTO",
+        "url": "https://weaviate.io/blog/authors"
+      },
+      "email": {
+        "value": "hello@weaviate.io",
+        "quote": "If you contact us by email (e.g., via hello@weaviate.io)",
+        "url": "https://weaviate.io/privacy"
+      },
+      "website": {
+        "value": "https://weaviate.io/",
+        "quote": "Weaviate",
+        "url": "https://weaviate.io/blog/authors"
+      }
+    },
+    "seed_website": "https://partners-db-update--tangerine-buttercream-20c32f.netlify.app/",
+    "source_urls": [
+      "https://weaviate.io/blog/authors",
+      "https://weaviate.io/privacy"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412317+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Seed supplied a partner-directory preview host; official corporate domain verified through Weaviate's current author directory and privacy policy.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "WEKA",
+    "record": {
+      "ceo": "Liran Zvibel",
+      "company_name": "WEKA",
+      "cto": "",
+      "email": "info@weka.io",
+      "website": "https://www.weka.io/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Liran Zvibel",
+        "quote": "Liran Zvibel\nCo-Founder & CEO",
+        "url": "https://www.weka.io/company/leadership"
+      },
+      "email": {
+        "value": "info@weka.io",
+        "quote": "info@weka.io",
+        "url": "https://www.weka.io/wp-content/uploads/files/resources/2024/03/five-weka-supports-business-agility.pdf"
+      },
+      "website": {
+        "value": "https://www.weka.io/",
+        "quote": "WEKA",
+        "url": "https://www.weka.io/company/leadership"
+      }
+    },
+    "seed_website": "https://www.weka.io/",
+    "source_urls": [
+      "https://www.weka.io/company/leadership",
+      "https://www.weka.io/wp-content/uploads/files/resources/2024/03/five-weka-supports-business-agility.pdf"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412328+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "notes": "Current official executive leadership lists no CTO. Older sources naming Shimon Ben-David are not used.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Wiz",
+    "record": {
+      "ceo": "Assaf Rappaport",
+      "company_name": "Wiz",
+      "cto": "Ami Luttwak",
+      "email": "sales@wiz.io",
+      "website": "https://www.wiz.io/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Assaf Rappaport",
+        "quote": "Assaf Rappaport\nCEO",
+        "url": "https://www.wiz.io/about"
+      },
+      "cto": {
+        "value": "Ami Luttwak",
+        "quote": "Ami Luttwak\nCTO",
+        "url": "https://www.wiz.io/about"
+      },
+      "email": {
+        "value": "sales@wiz.io",
+        "quote": "Contact your Wiz Account Executive or sales@wiz.io to learn more.",
+        "url": "https://www.datocms-assets.com/75231/1714480104-wiz_customer_support_plans_april2024.pdf"
+      },
+      "website": {
+        "value": "https://www.wiz.io/",
+        "quote": "Wiz",
+        "url": "https://www.wiz.io/about"
+      }
+    },
+    "seed_website": "https://www.wiz.io/",
+    "source_urls": [
+      "https://www.wiz.io/about",
+      "https://www.datocms-assets.com/75231/1714480104-wiz_customer_support_plans_april2024.pdf"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412334+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Official site says now part of Google Cloud; leadership entries remain explicitly CEO and CTO of Wiz. Sales mailbox is from official Wiz support-plan PDF.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "YASH Technologies",
+    "record": {
+      "ceo": "Manoj Baheti",
+      "company_name": "YASH Technologies",
+      "cto": "",
+      "email": "info@yash.com",
+      "website": "https://www.yash.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Manoj Baheti",
+        "quote": "Manoj Baheti, Founder and CEO, YASH Technologies.",
+        "url": "https://www.yash.com/press_release/yash-technologies-gptw-recognition-2026/"
+      },
+      "email": {
+        "value": "info@yash.com",
+        "quote": "For any assistance mail us to info@yash.com",
+        "url": "https://www.yash.com/contact-us/"
+      },
+      "website": {
+        "value": "https://www.yash.com/",
+        "quote": "YASH Technologies",
+        "url": "https://www.yash.com/press_release/yash-technologies-gptw-recognition-2026/"
+      }
+    },
+    "seed_website": "https://www.yash.com/",
+    "source_urls": [
+      "https://www.yash.com/press_release/yash-technologies-gptw-recognition-2026/",
+      "https://www.yash.com/contact-us/"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412340+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [
+      "cto"
+    ],
+    "notes": "Official indexed pages retrieved in search; direct fetch returned 403. No explicit corporate CTO found.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "You.com",
+    "record": {
+      "ceo": "Richard Socher",
+      "company_name": "You.com",
+      "cto": "Saahil Jain",
+      "email": "support@you.com",
+      "website": "https://you.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Richard Socher",
+        "quote": "Richard Socher is the CEO and founder of You.com",
+        "url": "https://about.you.com/about"
+      },
+      "cto": {
+        "value": "Saahil Jain",
+        "quote": "Saahil Jain\nChief Technology Officer",
+        "url": "https://about.you.com/about"
+      },
+      "email": {
+        "value": "support@you.com",
+        "quote": "General queries support@you.com for all other queries.",
+        "url": "https://you.com/docs/support/get-help"
+      },
+      "website": {
+        "value": "https://you.com/",
+        "quote": "You.com",
+        "url": "https://about.you.com/about"
+      }
+    },
+    "seed_website": "https://you.com/",
+    "source_urls": [
+      "https://about.you.com/about",
+      "https://you.com/docs/support/get-help"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412346+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Saahil Jain named CTO in 2026; general query mailbox explicitly published in current docs.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Zapier",
+    "record": {
+      "ceo": "Wade Foster",
+      "company_name": "Zapier",
+      "cto": "Bryan Helmig",
+      "email": "partners@zapier.com",
+      "website": "https://zapier.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Wade Foster",
+        "quote": "Wade Foster (CEO)",
+        "url": "https://zapier.com/about"
+      },
+      "cto": {
+        "value": "Bryan Helmig",
+        "quote": "Bryan Helmig (CTO)",
+        "url": "https://zapier.com/about"
+      },
+      "email": {
+        "value": "partners@zapier.com",
+        "quote": "feel free to reach out to us at partners@zapier.com.",
+        "url": "https://zapier.com/l/solution-partner"
+      },
+      "website": {
+        "value": "https://zapier.com/",
+        "quote": "Zapier",
+        "url": "https://zapier.com/about"
+      }
+    },
+    "seed_website": "https://zapier.com/",
+    "source_urls": [
+      "https://zapier.com/about",
+      "https://zapier.com/l/solution-partner"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412353+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Partner-program mailbox; contact@zapier.com is described elsewhere by Zapier as no-reply and was excluded.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  },
+  {
+    "company_name": "Zilliz",
+    "record": {
+      "ceo": "Charles Xie",
+      "company_name": "Zilliz",
+      "cto": "James Luan",
+      "email": "info@zilliz.com",
+      "website": "https://zilliz.com/"
+    },
+    "evidence": {
+      "ceo": {
+        "value": "Charles Xie",
+        "quote": "Charles Xie\nFounder & CEO of Zilliz",
+        "url": "https://zilliz.com/authors/Charles_Xie"
+      },
+      "cto": {
+        "value": "James Luan",
+        "quote": "James Luan is the CTO of Zilliz.",
+        "url": "https://zilliz.com/blog/vector-lakebase-ai-data-silo"
+      },
+      "email": {
+        "value": "info@zilliz.com",
+        "quote": "info@zilliz.com",
+        "url": "https://github.com/zilliztech"
+      },
+      "website": {
+        "value": "https://zilliz.com/",
+        "quote": "Zilliz",
+        "url": "https://zilliz.com/authors/Charles_Xie"
+      }
+    },
+    "seed_website": "https://zilliz.com/",
+    "source_urls": [
+      "https://zilliz.com/authors/Charles_Xie",
+      "https://zilliz.com/blog/vector-lakebase-ai-data-silo",
+      "https://github.com/zilliztech"
+    ],
+    "checked_at": "2026-12-01T06:42:25.412361+00:00",
+    "status": "completed",
+    "errors": [],
+    "missing_fields": [],
+    "notes": "Generic email on official Zilliz GitHub organization profile.",
+    "collection_method": "primary_source_review",
+    "ai_enabled": false
+  }
+]

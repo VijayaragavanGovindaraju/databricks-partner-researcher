@@ -1,286 +1,96 @@
-# Company Researcher Agent
+# Databricks Partner Researcher
 
-Company Researcher Agent searches the web for information about a user-supplied company and returns it in a structured format defined by user-supplied JSON schema.
+Download the entire public Databricks partner directory and research each company's public business details. The final CSV has exactly these columns, in this order:
 
-## 🚀 Quickstart with LangGraph server
-
-Set API keys for the LLM of choice (Anthropic is set by default in `src/agent/graph.py`) and [Tavily API](https://tavily.com/):
-```
-cp .env.example .env
+```text
+ceo,company_name,cto,email,website
 ```
 
-Clone the repository and launch the assistant [using the LangGraph server](https://langchain-ai.github.io/langgraph/cloud/reference/cli/#dev):
+Directory membership comes from the public Databricks JSON feed, never from model guesses, sitemap slugs, or search-result snippets. Companies without verified details still appear in the CSV, with empty cells.
+
+## Quick start (Python 3.11+)
+
+Directory discovery and the batch CLI use only the Python standard library. No pip installation is required for these two commands:
+
 ```bash
-curl -LsSf https://astral.sh/uv/install.sh | sh
-git clone https://github.com/langchain-ai/company-researcher.git
-cd company-researcher
-uvx --refresh --from "langgraph-cli[inmem]" --with-editable . --python 3.11 langgraph dev
+python3 fetch-all-partners.py --output partners.json
+PYTHONPATH=src python3 -m agent.batch --input partners.json --output databricks_partners_full.csv --workers 3
 ```
 
-![company_people_researcher](https://github.com/user-attachments/assets/f651d18c-8cf8-4dde-87cb-3daed59c7fa0)
+Put your credentials in `.env` (see `.env.example`). Keep this file private. `TAVILY_API_KEY` enables targeted web search. `NVIDIA_API_KEY` enables extraction with the project's NVIDIA model; `OPENAI_API_KEY` and the `RESEARCH_LLM_BASE_URL` / `RESEARCH_LLM_MODEL` settings support an alternative OpenAI-compatible service. Web search and model providers can consume credits. No key is needed to download the directory.
 
-## How it works
+Start with `--limit 3` to check research quality and API access. Remove `--limit` to research all companies. The CSV always includes every manifest company, including rows awaiting research.
 
-Company Researcher Agent follows a multi-step research and extraction workflow that separates web research from schema extraction, allowing for better resource management and comprehensive data collection:
-
-   - **Research Phase**: The system performs intelligent web research on the input company:
-     - Uses an LLM to generate targeted search queries based on the schema requirements (up to `max_search_queries`)
-     - Executes concurrent web searches via [Tavily API](https://tavily.com/), retrieving up to `max_search_results` results per query
-     - Takes structured research notes focused on schema-relevant information
-   - **Extraction Phase**: After research is complete, the system:
-     - Consolidates all research notes
-     - Uses an LLM to extract and format the information according to the user-defined schema
-     - Returns the structured data in the exact format requested
-   - **Reflection Phase**: The system evaluates the quality of extracted information:
-     - Analyzes completeness of required fields
-     - Identifies any missing or incomplete information
-     - Generates targeted follow-up search queries if needed
-     - Continues research until information is satisfactory or max reflection steps reached
-
-## Configuration
-
-The configuration for Company Researcher Agent is defined in the `src/agent/configuration.py` file: 
-* `max_search_queries`: int = 3 # Max search queries per company
-* `max_search_results`: int = 3 # Max search results per query
-* `max_reflection_steps`: int = 1 # Max reflection steps
-
-## Inputs 
-
-The user inputs are: 
-
-```
-* company: str - A company to research
-* extraction_schema: Optional[dict] - A JSON schema for the output
-* user_notes: Optional[str] - Any additional notes about the company from the user
+```bash
+# Resume: already researched rows are skipped automatically.
+PYTHONPATH=src python3 -m agent.batch --input partners.json --output databricks_partners_full.csv --workers 3
+# Retry previous errors, or deliberately refresh all research.
+PYTHONPATH=src python3 -m agent.batch --input partners.json --output databricks_partners_full.csv --retry-failed
+# Public website contact extraction without search/model calls.
+PYTHONPATH=src python3 -m agent.batch --input partners.json --output contacts.csv --no-ai
 ```
 
-If a schema is not provided, the system will use a default schema (`DEFAULT_EXTRACTION_SCHEMA`) defined in `src/agent/state.py`.
+Use Ctrl+C to stop a run. Each completed company is saved atomically, so the same command resumes later. Run only one writer against a particular output file at a time. Prefer the same runner for a resume; Python and Node can normalize some Unicode names differently, causing a small number of rows to be researched again if you switch.
 
-### Schemas  
+## Node runner (Node 20+)
 
-> ⚠️ **WARNING:** JSON schemas require `title` and `description` fields for [extraction](https://python.langchain.com/docs/how_to/structured_output/#typeddict-or-json-schema).
-> ⚠️ **WARNING:** Avoid JSON objects with nesting; LLMs have challenges performing structured extraction from nested objects. See examples below that we have tested. 
+The native-fetch runner supports the same output and checkpoint format and requires no npm dependencies. Use it when Node has network access in your environment:
 
-Here is an example schema that can be supplied to research a company:  
-
-* See the trace [here](https://smith.langchain.com/public/9f51fb8b-9486-4cd2-90ed-895f7932304e/r).
-
-    <details>
-    <summary>Example schema</summary>
-
-    ```
-    {
-        "title": "CompanyInfo",
-        "description": "Basic information about a company",
-        "type": "object",
-        "properties": {
-            "company_name": {
-                "type": "string",
-                "description": "Official name of the company"
-            },
-            "founding_year": {
-                "type": "integer",
-                "description": "Year the company was founded"
-            },
-            "founder_names": {
-                "type": "array",
-                "items": {"type": "string"},
-                "description": "Names of the founding team members"
-            },
-            "product_description": {
-                "type": "string",
-                "description": "Brief description of the company's main product or service"
-            },
-            "funding_summary": {
-                "type": "string",
-                "description": "Summary of the company's funding history"
-            }
-        },
-        "required": ["company_name"]
-    }
-    ```
-    </details>
-
-Here is an example of a more complex schema: 
-
-* See the reflections steps in the trace [here](https://smith.langchain.com/public/36f0d917-4edd-4d55-8dbf-6d6ec8a25754/r).
-
-    <details>
-    <summary>Example complex schema</summary>
-
-    ```
-    HARD_EXTRACTION_SCHEMA = {
-        "title": "CompanyInfo",
-        "description": "Comprehensive information about a company with confidence tracking",
-        "type": "object",
-        "properties": {
-            "company_name": {
-                "type": "string",
-                "description": "Official name of the company"
-            },
-            "verified_company": {
-                "type": "boolean",
-                "description": "Confirmation this is the intended company, not a similarly named one"
-            },
-            "similar_companies": {
-                "type": "array",
-                "items": {"type": "string"},
-                "description": "List of similarly named companies that could be confused with the target"
-            },
-            "distinguishing_features": {
-                "type": "string",
-                "description": "Key features that distinguish this company from similarly named ones"
-            },
-            "key_executives": {
-                "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {
-                        "name": {"type": "string"},
-                        "title": {"type": "string"},
-                        "verification_date": {"type": "string"},
-                        "confidence_level": {
-                            "type": "string",
-                            "enum": ["high", "medium", "low", "uncertain"]
-                        },
-                        "source": {"type": "string"}
-                    }
-                }
-            },
-            "org_chart_summary": {
-                "type": "string",
-                "description": "Brief description of organizational structure"
-            },
-            "leadership_caveats": {
-                "type": "string",
-                "description": "Any uncertainties or caveats about leadership information"
-            },
-            "main_products": {
-                "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {
-                        "name": {"type": "string"},
-                        "description": {"type": "string"},
-                        "launch_date": {"type": "string"},
-                        "current_status": {"type": "string"}
-                    }
-                }
-            },
-            "services": {
-                "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {
-                        "name": {"type": "string"},
-                        "description": {"type": "string"},
-                        "target_market": {"type": "string"}
-                    }
-                }
-            },
-            "recent_developments": {
-                "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {
-                        "date": {"type": "string"},
-                        "title": {"type": "string"},
-                        "summary": {"type": "string"},
-                        "source_url": {"type": "string"},
-                        "significance": {"type": "string"}
-                    }
-                },
-                "description": "Major news and developments from the last 6 months"
-            },
-            "historical_challenges": {
-                "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {
-                        "issue_type": {"type": "string"},
-                        "description": {"type": "string"},
-                        "date_period": {"type": "string"},
-                        "resolution": {"type": "string"},
-                        "current_status": {"type": "string"}
-                    }
-                },
-                "description": "Past challenges, issues, or controversies"
-            },
-            "sources": {
-                "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {
-                        "url": {"type": "string"},
-                        "title": {"type": "string"},
-                        "date_accessed": {"type": "string"},
-                        "information_type": {
-                            "type": "array",
-                            "items": {"type": "string"},
-                            "description": "Types of information sourced from this link (e.g., leadership, products, news)"
-                        }
-                    }
-                }
-            },
-            "company_summary": {
-                "type": "string",
-                "description": "Concise, dense summary of the most important company information (max 250 words)"
-            }
-        },
-        "required": [
-            "company_name",
-            "verified_company",
-            "company_summary",
-            "key_executives",
-            "main_products",
-            "sources"
-        ]
-    }
-    ```
-    </details>
-
-
-## Evaluation
-
-Prior to engaging in any optimization, it is important to establish a baseline performance. This repository includes:
-
-1. A dataset consisting of a list of companies and the expected structured information to be extracted for each company.
-2. An evaluation script that can be used to evaluate the agent on this dataset.
-
-### Set up
-
-Make sure you have the LangSmith CLI installed:
-
-```shell
-pip install langsmith
+```bash
+node scripts/research-network.mjs --input partners.json --output databricks_partners_full.csv --workers 4
 ```
 
-And set your API key:
+It supports `--limit`, `--no-ai`, `--retry-failed`, and `--refresh`. It checks API access before research. Persistent authentication or quota errors disable only the affected provider: company-owned websites are still visited, and available services continue. Normal rate limits have bounded retries and recovery waits. The summary lists `degraded_services`; each affected row records the missing research capability. Concurrency is bounded; search and model requests have independent pacing. A full directory research run can take substantial time; duration depends on site availability and provider limits.
 
-```shell
-export LANGSMITH_API_KEY=<your_langsmith_api_key>
-export ANTHROPIC_API_KEY=<your_anthropic_api_key>
+## LangGraph Studio
+
+Install the project and launch the server from this folder:
+
+```bash
+uv run --with 'langgraph-cli[inmem]' langgraph dev
 ```
 
-### Evaluation metric
+The `company_researcher` graph configured in `langgraph.json` runs the new `partner_graph.py` workflow. Input:
 
-A score between 0 and 1 is assigned to each extraction result by an LLM model that acts
-as a judge.
-
-The model assigns the score based on how closely the extracted information matches the expected information.
-
-### Get the dataset
-
-Create a new dataset in LangSmith using the code in the `eval` folder:
-
-```shell
-python eval/create_dataset.py
+```json
+{
+  "manifest_path": "partners.json",
+  "output_path": "databricks_partners_full.csv",
+  "workers": 3,
+  "max_partners": 0,
+  "no_ai": false,
+  "retry_failed": false
+}
 ```
 
-### Run the evaluation
+`max_partners: 0` means research all companies; a positive number limits NEW research in this invocation. It does not truncate the partner directory. Existing manifests are reused; run discovery again explicitly when you want a fresh directory snapshot. `graph.py` also exports this same graph for compatibility with existing imports.
 
-To run the evaluation, you can use the `run_eval.py` script in the `eval` folder. This will create a new experiment in LangSmith for the dataset you created in the previous step.
+## Included directory snapshot
 
-```shell
-python eval/run_eval.py --experiment-prefix "My custom prefix" --agent-url http://localhost:2024
+The official feed downloaded on 1 December 2026 contains **1,990 listings**, merged into **1,966 unique company names** with all source IDs retained. The cleaned directory manifest provides **1,264 corporate website links** before enrichment. The source bytes are saved in `data/databricks-partners-raw.json`; you can reproduce discovery without network access:
+
+```bash
+python3 fetch-all-partners.py --snapshot data/databricks-partners-raw.json --output partners.json --csv databricks_directory.csv
+```
+
+`databricks_directory.csv` is the directory-only baseline; CEO, CTO and email cells are empty until research. Use the full CSV and its summary to distinguish researched rows from pending ones.
+
+## Outputs and evidence
+
+- `partners.json`: authoritative deduplicated partner manifest with directory provenance.
+- `databricks_partners_full.csv`: the requested five columns, UTF-8 with BOM for Excel.
+- `databricks_partners_full.evidence.json`: per-company checkpoints, source URLs, literal evidence excerpts, research timestamps, errors, and missing fields.
+- `databricks_partners_full.summary.json`: total/researched/pending counts, field coverage, and the reason for a halted run. A researched row can still have missing fields; check `missing_fields` in the evidence file.
+
+Selected records were independently checked against primary company sources by additional researchers; their evidence is also retained in `data/curated-partners.json`.
+
+The number of directory listings is not the same as the number of unique company names. Duplicate directory entries are merged; the manifest preserves their source IDs. Public listings can change over time. A complete directory export does not mean every CEO, CTO, email, or website can be found.
+
+Names and contact details are accepted only with source support. The researcher prefers company-owned sources and literal role/name quotations. It does not create email addresses from name patterns. A missing CTO may mean the company does not publish that role. A recent fetch does not by itself prove that a source page is current; use evidence dates and review high-impact records. Search results, dynamic websites, inaccessible pages, and ambiguous company identities can leave gaps. Website links listed by Databricks may themselves be outdated or redirected.
+
+## Checks
+
+```bash
+PYTHONPATH=src python3 -m unittest discover -s tests -v
+node --test tests/test_network.mjs
 ```

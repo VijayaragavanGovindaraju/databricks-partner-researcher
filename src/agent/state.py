@@ -2,106 +2,85 @@ from dataclasses import dataclass, field
 from typing import Any, Optional, Annotated
 import operator
 
-
 DEFAULT_EXTRACTION_SCHEMA = {
-    "title": "CompanyInfo",
-    "description": "Basic information about a company",
+    "title": "PartnerRecord",
+    "description": "Structured information about a partner company",
     "type": "object",
     "properties": {
         "company_name": {
             "type": "string",
-            "description": "Official name of the company",
+            "description": "Official name of the partner company",
         },
-        "founding_year": {
-            "type": "integer",
-            "description": "Year the company was founded",
-        },
-        "founder_names": {
-            "type": "array",
-            "items": {"type": "string"},
-            "description": "Names of the founding team members",
-        },
-        "product_description": {
+        "website": {
             "type": "string",
-            "description": "Brief description of the company's main product or service",
+            "description": "Primary corporate website URL",
         },
-        "funding_summary": {
+        "ceo": {
             "type": "string",
-            "description": "Summary of the company's funding history",
+            "description": "Full name of the current Chief Executive Officer (CEO)",
+        },
+        "cto": {
+            "type": "string",
+            "description": "Full name of the current Chief Technology Officer (CTO)",
+        },
+        "email": {
+            "type": "string",
+            "description": "Official business contact email address",
         },
     },
-    "required": ["company_name"],
+    "required": ["company_name", "website", "ceo", "cto", "email"],
 }
 
 
 @dataclass(kw_only=True)
 class InputState:
-    """Input state defines the interface between the graph and the user (external API)."""
+    """Input state defines the interface between the graph and the user."""
 
-    company: str
-    "Company to research provided by the user."
+    directory_url: str = field(
+        default="https://www.databricks.com/partners/partner-directory?itm_source=www&itm_category=partners&itm_page=partners&itm_location=body&itm_component=choose-demo&itm_offer=partner-directory"
+    )
+    "Databricks Partner Directory URL to scan."
+
+    max_partners: int = field(default=10)
+    "Maximum number of partners to extract and research in one batch."
 
     extraction_schema: dict[str, Any] = field(
         default_factory=lambda: DEFAULT_EXTRACTION_SCHEMA
     )
-    "The json schema defines the information the agent is tasked with filling out."
+    "The json schema defining the 5 output columns."
 
-    user_notes: Optional[dict[str, Any]] = field(default=None)
-    "Any notes from the user to start the research process."
+    user_notes: Optional[str] = field(default=None)
+    "Optional notes from the user."
 
 
 @dataclass(kw_only=True)
 class OverallState:
-    """Input state defines the interface between the graph and the user (external API)."""
+    """Internal graph state tracking the directory queue and individual company research."""
 
-    company: str
-    "Company to research provided by the user."
+    directory_url: str = field(default="")
+    max_partners: int = field(default=10)
+    company: str = field(default="")
+    partner_queue: list[str] = field(default_factory=list)
+    all_partner_records: list[dict[str, Any]] = field(default_factory=list)
 
     extraction_schema: dict[str, Any] = field(
         default_factory=lambda: DEFAULT_EXTRACTION_SCHEMA
     )
-    "The json schema defines the information the agent is tasked with filling out."
-
-    user_notes: str = field(default=None)
-    "Any notes from the user to start the research process."
-
-    search_queries: list[str] = field(default=None)
-    "List of generated search queries to find relevant information"
-
-    search_results: list[dict] = field(default=None)
-    "List of search results"
-
+    user_notes: Optional[str] = field(default=None)
+    search_queries: list[str] = field(default_factory=list)
+    search_results: list[dict] = field(default_factory=list)
     completed_notes: Annotated[list, operator.add] = field(default_factory=list)
-    "Notes from completed research related to the schema"
-
-    info: dict[str, Any] = field(default=None)
-    """
-    A dictionary containing the extracted and processed information
-    based on the user's query and the graph's execution.
-    This is the primary output of the enrichment process.
-    """
-
-    is_satisfactory: bool = field(default=None)
-    "True if all required fields are well populated, False otherwise"
-
+    info: dict[str, Any] = field(default_factory=dict)
+    is_satisfactory: bool = field(default=False)
     reflection_steps_taken: int = field(default=0)
-    "Number of times the reflection node has been executed"
 
 
 @dataclass(kw_only=True)
 class OutputState:
-    """The response object for the end user.
+    """The final batch output returned to the user."""
 
-    This class defines the structure of the output that will be provided
-    to the user after the graph's execution is complete.
-    """
+    all_partner_records: list[dict[str, Any]]
+    "List of 5-column records for every scanned partner."
 
-    info: dict[str, Any]
-    """
-    A dictionary containing the extracted and processed information
-    based on the user's query and the graph's execution.
-    This is the primary output of the enrichment process.
-    """
-
-    search_results: list[dict] = field(default=None)
-    "List of search results"
+    csv_path: str = field(default="databricks_partners.csv")
+    "File path where the CSV output is saved."
